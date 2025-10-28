@@ -1,0 +1,23 @@
+/* Common styles for all theme pages */
+
+.lecture-section {
+    background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+}
+
+.practice-section {
+    background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+}
+
+.code-block {
+    background-color: #1e293b;
+    border-radius: 0.5rem;
+    font-family: 'Courier New', monospace;
+    overflow-x: auto;
+}
+
+.step-number {
+    background: linear-gradient(135deg, #3b82f6, #2563eb);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}

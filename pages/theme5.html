@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тема 5: Современные эффекты - Лекция и Практика</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="../styles/common.css" rel="stylesheet">
+    <style>
+        /* Theme-specific styles */
+        .lecture-section {
+            background: linear-gradient(135deg, #fdf2f8 0%, #fce7f3 100%);
+        }
+        .practice-section {
+            background: linear-gradient(135deg, #fff7ed 0%, #ffedd5 100%);
+        }
+        .step-number {
+            background: linear-gradient(135deg, #ec4899, #d946ef);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .parallax-element {
+            transform: translateZ(0);
+            will-change: transform;
+        }
+        .floating-element {
+            animation: float 8s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+        .three-d-element {
+            transform-style: preserve-3d;
+            transition: transform 0.5s ease;
+        }
+        .three-d-element:hover {
+            transform: rotateY(20deg) rotateX(10deg);
+        }
+        .transform-style-3d-preserve {
+            transform-style: preserve-3d;
+        }
+        .backface-hidden {
+            backface-visibility: hidden;
+        }
+        .rotate-x-15 {
+            transform: rotateX(15deg);
+        }
+        .rotate-y-15 {
+            transform: rotateY(15deg);
+        }
+        .rotate-y-45 {
+            transform: rotateY(45deg);
+        }
+        .rotate-x-10 {
+            transform: rotateX(10deg);
+        }
+        .perspective-1000 {
+            perspective: 1000px;
+        }
+        .parallax-example-container {
+            perspective: 1px;
+            transform-style: preserve-3d;
+            height: 200px;
+            overflow: hidden;
+        }
+        .parallax-layer {
+            transform: translateZ(0);
+            will-change: transform;
+        }
+        .step-number {
+            background: linear-gradient(135deg, #ec4899, #d946ef);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .parallax-element {
+            transform: translateZ(0);
+            will-change: transform;
+        }
+        .floating-element {
+            animation: float 8s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+        .three-d-element {
+            transform-style: preserve-3d;
+            transition: transform 0.5s ease;
+        }
+        .three-d-element:hover {
+            transform: rotateY(20deg) rotateX(10deg);
+        }
+        .transform-style-3d-preserve {
+            transform-style: preserve-3d;
+        }
+        .backface-hidden {
+            backface-visibility: hidden;
+        }
+        .rotate-x-15 {
+            transform: rotateX(15deg);
+        }
+        .rotate-y-15 {
+            transform: rotateY(15deg);
+        }
+        .rotate-y-45 {
+            transform: rotateY(45deg);
+        }
+        .rotate-y-15 {
+            transform: rotateY(15deg);
+        }
+        .rotate-x-10 {
+            transform: rotateX(10deg);
+        }
+        .perspective-1000 {
+            perspective: 1000px;
+        }
+        .parallax-example-container {
+            perspective: 1px;
+            transform-style: preserve-3d;
+            height: 200px;
+            overflow: hidden;
+        }
+        .parallax-layer {
+            transform: translateZ(0);
+            will-change: transform;
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50 text-gray-800">
+    <!-- Header -->
+    <header class="bg-white shadow-sm py-6">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex items-center justify-between">
+                <div>
+                    <h1 class="text-2xl font-bold text-gray-900">Современные эффекты</h1>
+                    <p class="text-gray-600">Тема 5: 4 академических часа</p>
+                </div>
+                <a href="../index.html" class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition-colors">
+                    ← Назад к курсу
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 py-12">
+        <!-- Lecture Section -->
+        <section class="lecture-section rounded-2xl p-8 mb-12 shadow-lg">
+            <div class="flex items-center mb-6">
+                <div class="w-12 h-12 bg-pink-500 rounded-full flex items-center justify-center text-white text-xl font-bold mr-4">
+                    📘
+                </div>
+                <h2 class="text-3xl font-bold text-gray-800">Лекционная часть</h2>
+            </div>
+            
+            <div class="space-y-6">
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-pink-700 mb-4">1. Введение в современные визуальные эффекты</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        Современные визуальные эффекты позволяют создавать более интерактивные и 
+                        захватывающие веб-страницы. Они используются для улучшения пользовательского 
+                        опыта, акцентирования внимания на важных элементах и создания уникального 
+                        визуального стиля.
+                    </p>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-pink-700 mb-4">2. Parallax-эффект</h3>
+                    <p class="text-gray-700 leading-relaxed mb-4">
+                        Parallax-эффект — это визуальный прием, при котором фон и передний план 
+                        двигаются с разной скоростью, создавая иллюзию глубины. Этот эффект 
+                        активно используется в современном веб-дизайне для создания более 
+                        увлекательного пользовательского опыта.
+                    </p>
+                    <div class="p-4 bg-gradient-to-b from-blue-100 to-purple-100 rounded-lg mb-4">
+                        <h4 class="font-semibold text-gray-800 mb-2">Пример Parallax-эффекта:</h4>
+                        <!-- Parallax container -->
+                        <div class="relative h-64 overflow-hidden rounded-lg" style="background: linear-gradient(45deg, #667eea 0%, #764ba2 100%);">
+                            <div id="parallax-example" class="h-full w-full absolute top-0 left-0" style="transform: translateZ(0); will-change: transform;">
+                                <div class="absolute top-1/4 left-1/4 w-16 h-16 bg-white/30 backdrop-blur-sm rounded-full flex items-center justify-center text-white font-bold">Слой 1</div>
+                                <div class="absolute top-1/3 left-1/2 w-20 h-20 bg-white/40 backdrop-blur-sm rounded-lg flex items-center justify-center text-white font-bold">Слой 2</div>
+                                <div class="absolute top-1/2 left-2/3 w-24 h-24 bg-white/50 backdrop-blur-sm rounded-xl flex items-center justify-center text-white font-bold">Слой 3</div>
+                            </div>
+                            <div class="absolute bottom-4 left-1/2 transform -translate-x-1/2 text-white text-center">
+                                <p class="text-sm">Прокрутите страницу, чтобы увидеть эффект</p>
+                            </div>
+                        </div>
+                    </div>
+                    <ul class="list-disc list-inside text-gray-700 space-y-2">
+                        <li><strong>Иллюзия глубины</strong> — создание пространственного восприятия</li>
+                        <li><strong>Фокусировка внимания</strong> — направление внимания пользователя</li>
+                        <li><strong>Уникальный стиль</strong> — выделение сайта среди конкурентов</li>
+                        <li><strong>Оптимизация производительности</strong> — использование transform и will-change</li>
+                        <li><strong>Адаптивность</strong> — отключение эффекта на мобильных устройствах</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-pink-700 mb-4">3. CSS 3D-эффекты</h3>
+                    <p class="text-gray-700 leading-relaxed mb-4">
+                        CSS 3D-эффекты позволяют создавать объемные элементы без использования 
+                        JavaScript или Canvas. Они используют свойства transform с 3D-функциями 
+                        для создания вращающихся, наклоняющихся и перемещающихся элементов в 
+                        трехмерном пространстве.
+                    </p>
+                    <div class="p-4 bg-gradient-to-b from-purple-100 to-pink-100 rounded-lg mb-4">
+                        <h4 class="font-semibold text-gray-800 mb-2">Пример 3D-эффекта:</h4>
+                        <!-- 3D Card Example -->
+                        <div class="flex justify-center" style="perspective: 1000px;">
+                            <div id="three-d-card" class="w-48 h-32 bg-gradient-to-r from-indigo-500 to-purple-600 rounded-xl flex items-center justify-center text-white text-lg font-bold cursor-pointer transform-style-3d-preserve transition-transform duration-500"
+                                 style="transform: rotateY(0deg);">
+                                3D Карточка
+                            </div>
+                        </div>
+                        <p class="text-sm text-center mt-2">Наведите курсор на элемент, чтобы увидеть 3D-эффект</p>
+                    </div>
+                    <ul class="list-disc list-inside text-gray-700 space-y-2">
+                        <li><strong>Transform функции</strong> — rotateX, rotateY, rotateZ, translateZ</li>
+                        <li><strong>Perspective</strong> — создание перспективы для 3D-эффектов</li>
+                        <li><strong>Transform-style</strong> — сохранение 3D-пространства для потомков</li>
+                        <li><strong>Backface-visibility</strong> — скрытие задней стороны элемента</li>
+                        <li><strong>Переходы и анимации</strong> — плавные 3D-переходы</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-pink-700 mb-4">4. Анимации и переходы</h3>
+                    <p class="text-gray-700 leading-relaxed mb-4">
+                        CSS-анимации и переходы добавляют интерактивность и плавность 
+                        взаимодействия с элементами. Они могут использоваться для анимации 
+                        hover-эффектов, загрузчиков, уведомлений и других визуальных компонентов.
+                    </p>
+                    <div class="p-4 bg-gradient-to-b from-yellow-100 to-orange-100 rounded-lg mb-4">
+                        <h4 class="font-semibold text-gray-800 mb-2">Примеры анимаций:</h4>
+                        <div class="flex flex-wrap justify-center gap-6">
+                            <!-- Floating element -->
+                            <div class="floating-element w-16 h-16 bg-blue-500 rounded-full flex items-center justify-center text-white font-bold">
+                                ↑↓
+                            </div>
+                            
+                            <!-- Bouncing element -->
+                            <div id="bounce-element" class="w-16 h-16 bg-green-500 rounded-lg flex items-center justify-center text-white font-bold animate-bounce">
+                                ↧
+                            </div>
+                            
+                            <!-- Spinning element -->
+                            <div class="w-16 h-16 bg-purple-500 rounded-full flex items-center justify-center text-white font-bold animate-spin">
+                                ♺
+                            </div>
+                            
+                            <!-- Pulsing element -->
+                            <div class="w-16 h-16 bg-red-500 rounded-full flex items-center justify-center text-white font-bold animate-pulse">
+                                ❤
+                            </div>
+                        </div>
+                        <p class="text-sm text-center mt-2">Различные анимационные эффекты в действии</p>
+                    </div>
+                    <ul class="list-disc list-inside text-gray-700 space-y-2">
+                        <li><strong>Keyframes</strong> — определение анимации с ключевыми кадрами</li>
+                        <li><strong>Transition</strong> — плавные переходы между состояниями</li>
+                        <li><strong>Animation-fill-mode</strong> — поведение анимации до и после</li>
+                        <li><strong>Easing-функции</strong> — контроль скорости анимации</li>
+                        <li><strong>Performance</strong> — оптимизация с помощью transform и opacity</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-pink-700 mb-4">5. Практические применения эффектов</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="bg-gray-100 p-4 rounded-lg">
+                            <h4 class="font-semibold text-pink-700 mb-2">Карточки с hover-эффектами</h4>
+                            <div class="three-d-element w-full h-32 bg-gradient-to-r from-blue-400 to-indigo-500 rounded-xl flex items-center justify-center text-white font-bold text-lg cursor-pointer transform transition-transform duration-500 hover:scale-105 hover:rotate-y-15 hover:rotate-x-10">
+                                Наведи на меня
+                            </div>
+                            <p class="text-gray-700 text-sm mt-2">3D-вращение карточек при наведении, тени, масштабирование</p>
+                        </div>
+                        <div class="bg-gray-100 p-4 rounded-lg">
+                            <h4 class="font-semibold text-pink-700 mb-2">3D-куб</h4>
+                            <div class="flex justify-center">
+                                <div class="three-d-cube-container w-40 h-40 flex items-center justify-center" style="perspective: 1000px;">
+                                    <div id="demo-cube" class="three-d-cube w-24 h-24 relative transform-style-3d-preserve transition-transform duration-700"
+                                         style="transform-style: preserve-3d; transform: rotateX(0) rotateY(0);">
+                                        <div class="cube-face absolute w-24 h-24 bg-blue-500 flex items-center justify-center text-white font-bold text-sm backface-hidden front" style="transform: translateZ(48px);">
+                                            Перед
+                                        </div>
+                                        <div class="cube-face absolute w-24 h-24 bg-purple-500 flex items-center justify-center text-white font-bold text-sm backface-hidden back" style="transform: rotateY(180deg) translateZ(48px);">
+                                            Зад
+                                        </div>
+                                        <div class="cube-face absolute w-24 h-24 bg-green-500 flex items-center justify-center text-white font-bold text-sm backface-hidden right" style="transform: rotateY(90deg) translateZ(48px);">
+                                            Право
+                                        </div>
+                                        <div class="cube-face absolute w-24 h-24 bg-yellow-500 flex items-center justify-center text-white font-bold text-sm backface-hidden left" style="transform: rotateY(-90deg) translateZ(48px);">
+                                            Лево
+                                        </div>
+                                        <div class="cube-face absolute w-24 h-24 bg-red-500 flex items-center justify-center text-white font-bold text-sm backface-hidden top" style="transform: rotateX(90deg) translateZ(48px);">
+                                            Верх
+                                        </div>
+                                        <div class="cube-face absolute w-24 h-24 bg-indigo-500 flex items-center justify-center text-white font-bold text-sm backface-hidden bottom" style="transform: rotateX(-90deg) translateZ(48px);">
+                                            Низ
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="text-gray-700 text-sm mt-2">3D-куб с эффектом вращения при наведении</p>
+                        </div>
+                        <div class="bg-gray-100 p-4 rounded-lg">
+                            <h4 class="font-semibold text-pink-700 mb-2">Анимированные иконки</h4>
+                            <div class="flex justify-center gap-4 py-4">
+                                <div class="w-12 h-12 bg-yellow-400 rounded-full flex items-center justify-center text-white text-xl animate-bounce hover:animate-spin">
+                                    ⭐
+                                </div>
+                                <div class="w-12 h-12 bg-green-400 rounded-full flex items-center justify-center text-white text-xl animate-pulse hover:animate-ping">
+                                    🌟
+                                </div>
+                                <div class="w-12 h-12 bg-purple-400 rounded-full flex items-center justify-center text-white text-xl animate-spin hover:rotate-180 transition-transform duration-500">
+                                    ♻️
+                                </div>
+                            </div>
+                            <p class="text-gray-700 text-sm mt-2">Иконки с анимацией при наведении или прокрутке</p>
+                        </div>
+                        <div class="bg-gray-100 p-4 rounded-lg">
+                            <h4 class="font-semibold text-pink-700 mb-2">Навигация с эффектами</h4>
+                            <div class="flex justify-center">
+                                <div class="flex space-x-2 p-2 bg-gray-200 rounded-lg">
+                                    <div class="w-10 h-10 bg-blue-500 rounded-lg flex items-center justify-center text-white hover:bg-blue-600 transition-colors duration-300 hover:scale-110 transform">1</div>
+                                    <div class="w-10 h-10 bg-blue-500 rounded-lg flex items-center justify-center text-white hover:bg-blue-600 transition-colors duration-300 hover:scale-110 transform">2</div>
+                                    <div class="w-10 h-10 bg-blue-500 rounded-lg flex items-center justify-center text-white hover:bg-blue-600 transition-colors duration-300 hover:scale-110 transform">3</div>
+                                </div>
+                            </div>
+                            <p class="text-gray-700 text-sm mt-2">Анимированные меню и навигационные элементы</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-pink-700 mb-4">6. Оптимизация и совместимость</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        При использовании современных эффектов важно учитывать производительность 
+                        и совместимость с различными браузерами. Используйте свойства transform 
+                        и opacity для анимаций, так как они оптимизированы для GPU-рендеринга. 
+                        Проверяйте поддержку CSS-свойств в разных браузерах и предоставляйте 
+                        запасные варианты для старых браузеров.
+                    </p>
+                    <div class="mt-4 p-4 bg-gray-100 rounded-lg">
+                        <h4 class="font-semibold text-gray-800 mb-2">Практические советы:</h4>
+                        <ul class="list-disc list-inside text-gray-700 space-y-1">
+                            <li>Используйте <code class="bg-gray-800 text-white px-1 rounded">will-change</code> для элементов, которые будут анимироваться</li>
+                            <li>Ограничивайте количество сложных анимаций на странице</li>
+                            <li>Отключайте эффекты для пользователей с предпочтением в снижении анимации</li>
+                            <li>Тестируйте производительность на мобильных устройствах</li>
+                            <li>Используйте <code class="bg-gray-800 text-white px-1 rounded">@media (prefers-reduced-motion)</code> для доступности</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Practice Section -->
+        <section class="practice-section rounded-2xl p-8 shadow-lg">
+            <div class="flex items-center mb-6">
+                <div class="w-12 h-12 bg-orange-500 rounded-full flex items-center justify-center text-white text-xl font-bold mr-4">
+                    🛠️
+                </div>
+                <h2 class="text-3xl font-bold text-gray-800">Практическая работа</h2>
+            </div>
+            
+            <div class="space-y-6">
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-orange-700 mb-4">Цель практической работы</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        Научиться применять современные визуальные эффекты в веб-разработке, 
+                        освоить создание parallax-эффектов, 3D-анимаций и интерактивных элементов 
+                        с использованием CSS и JavaScript. Развить навыки создания привлекательных 
+                        и функциональных пользовательских интерфейсов.
+                    </p>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-orange-700 mb-4">Задание 1: Parallax-эффект</h3>
+                    <p class="text-gray-700 mb-4">Создайте страницу с параллакс-эффектом, реализовав следующие элементы:</p>
+                    <ol class="list-decimal list-inside text-gray-700 space-y-2">
+                        <li><strong>Фоновый параллакс</strong> — с несколькими слоями изображений с разной скоростью прокрутки</li>
+                        <li><strong>Текстовый параллакс</strong> — с движением текстовых элементов при прокрутке</li>
+                        <li><strong>Элементы с 3D-параллаксом</strong> — используя CSS transform и perspective</li>
+                        <li><strong>Адаптивность</strong> — отключение эффекта на мобильных устройствах</li>
+                    </ol>
+                    
+                    <div class="mt-4 p-4 bg-gray-100 rounded-lg">
+                        <h4 class="font-semibold text-gray-800 mb-2">Пример Parallax структуры:</h4>
+                        <p class="text-sm text-gray-700 mb-3">Для создания эффекта параллакса используйте следующую структуру:</p>
+                        <div class="code-block p-4 text-white text-sm">
+                            <pre>&lt;!-- Parallax контейнер --&gt;
+&lt;div class="parallax-container"&gt;
+  &lt;div class="parallax-layer layer-1" data-speed="0.5"&gt;
+    &lt;img src="foreground.png" alt="Foreground"&gt;
+  &lt;/div&gt;
+  &lt;div class="parallax-layer layer-2" data-speed="0.3"&gt;
+    &lt;img src="middle.png" alt="Middle"&gt;
+  &lt;/div&gt;
+  &lt;div class="parallax-layer layer-3" data-speed="0.1"&gt;
+    &lt;img src="background.png" alt="Background"&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;script&gt;
+  window.addEventListener('scroll', function() {
+    const scrollPosition = window.pageYOffset;
+    document.querySelectorAll('.parallax-layer').forEach(function(layer) {
+      const speed = parseFloat(layer.getAttribute('data-speed'));
+      const yPos = -(scrollPosition * speed);
+      layer.style.transform = 'translateY(' + yPos + 'px)';
+    });
+  });
+&lt;/script&gt;</pre>
+                        </div>
+                        <p class="text-sm text-gray-700 mt-2">Используйте разные значения speed для создания глубины: 0.1 для заднего плана (медленнее), 0.5 для переднего (быстрее).</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-orange-700 mb-4">Задание 2: 3D-эффекты</h3>
+                    <p class="text-gray-700 mb-4">Создайте интерактивные 3D-элементы, реализовав следующие компоненты:</p>
+                    <ol class="list-decimal list-inside text-gray-700 space-y-2">
+                        <li><strong>3D-куб</strong> — вращающийся при наведении с 6 сторонами</li>
+                        <li><strong>3D-карточки</strong> — с эффектом подъема и вращения при наведении</li>
+                        <li><strong>3D-галерея</strong> — с вращающимися изображениями</li>
+                        <li><strong>3D-навигация</strong> — с интерактивными 3D-кнопками</li>
+                    </ol>
+                    
+                    <div class="mt-4 p-4 bg-gray-100 rounded-lg">
+                        <h4 class="font-semibold text-gray-800 mb-2">Пример 3D-куба:</h4>
+                        <p class="text-sm text-gray-700 mb-3">Для создания 3D-куба используйте следующую структуру:</p>
+                        <div class="code-block p-4 text-white text-sm">
+                            <pre>&lt;!-- 3D Куб --&gt;
+&lt;div class="three-d-cube-container" style="perspective: 1000px;"&gt;
+  &lt;div class="three-d-cube" style="transform-style: preserve-3d;"&gt;
+    &lt;div class="cube-face front" style="transform: translateZ(100px);"&gt;Передняя&lt;/div&gt;
+    &lt;div class="cube-face back" style="transform: rotateY(180deg) translateZ(100px);"&gt;Задняя&lt;/div&gt;
+    &lt;div class="cube-face right" style="transform: rotateY(90deg) translateZ(100px);"&gt;Правая&lt;/div&gt;
+    &lt;div class="cube-face left" style="transform: rotateY(-90deg) translateZ(100px);"&gt;Левая&lt;/div&gt;
+    &lt;div class="cube-face top" style="transform: rotateX(90deg) translateZ(100px);"&gt;Верхняя&lt;/div&gt;
+    &lt;div class="cube-face bottom" style="transform: rotateX(-90deg) translateZ(100px);"&gt;Нижняя&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;style&gt;
+  .three-d-cube {
+    position: relative;
+    width: 200px;
+    height: 200px;
+    transform-style: preserve-3d;
+    transition: transform 1s ease;
+  }
+  
+  .three-d-cube:hover {
+    transform: rotateX(15deg) rotateY(15deg);
+  }
+  
+  .cube-face {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    border: 2px solid #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backface-visibility: hidden;
+  }
+&lt;/style&gt;</pre>
+                        </div>
+                        <p class="text-sm text-gray-700 mt-2">Обязательно используйте <code class="bg-gray-800 text-white px-1 rounded">transform-style: preserve-3d</code> и <code class="bg-gray-800 text-white px-1 rounded">backface-visibility: hidden</code> для правильного отображения 3D-объектов.</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-orange-700 mb-4">Задание 3: Анимированные элементы</h3>
+                    <p class="text-gray-700 mb-4">Создайте страницу с анимированными элементами, реализовав следующие компоненты:</p>
+                    <ol class="list-decimal list-inside text-gray-700 space-y-2">
+                        <li><strong>Плавающие элементы</strong> — с бесконечной анимацией движения</li>
+                        <li><strong>Анимированные иконки</strong> — с изменением формы или цвета при наведении</li>
+                        <li><strong>Загрузчики</strong> — с различными анимациями для индикации процессов</li>
+                        <li><strong>Счетчики</strong> — с анимацией при прокрутке до элемента</li>
+                    </ol>
+                    
+                    <div class="mt-4 p-4 bg-gray-100 rounded-lg">
+                        <h4 class="font-semibold text-gray-800 mb-2">Примеры анимаций:</h4>
+                        <p class="text-sm text-gray-700 mb-3">Для создания различных анимационных эффектов используйте следующие CSS свойства:</p>
+                        <div class="code-block p-4 text-white text-sm">
+                            <pre>&lt;!-- Плавающий элемент --&gt;
+&lt;div class="floating-element"&gt;Плавающий&lt;/div&gt;
+
+&lt;style&gt;
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+  }
+  
+  .floating-element {
+    animation: float 8s ease-in-out infinite;
+  }
+  
+  /* Вращающийся элемент */
+  .spinner {
+    animation: spin 2s linear infinite;
+  }
+  
+  @keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+  
+  /* Пульсирующий элемент */
+  .pulsing-element {
+    animation: pulse 2s infinite;
+  }
+  
+  @keyframes pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.8; transform: scale(1.1); }
+  }
+  
+  /* Прыгающий элемент */
+  .bouncing-element {
+    animation: bounce 2s infinite;
+  }
+  
+  @keyframes bounce {
+    0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+    40% { transform: translateY(-30px); }
+    60% { transform: translateY(-15px); }
+  }
+&lt;/style&gt;</pre>
+                        </div>
+                        <p class="text-sm text-gray-700 mt-2">Используйте <code class="bg-gray-800 text-white px-1 rounded">transform</code> и <code class="bg-gray-800 text-white px-1 rounded">opacity</code> для плавных анимаций, так как они оптимизированы для GPU-рендеринга.</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-orange-700 mb-4">Задание 4: Интерактивный эффектный сайт</h3>
+                    <p class="text-gray-700 leading-relaxed mb-4">
+                        Создайте полноценную веб-страницу с использованием всех изученных эффектов. 
+                        Страница должна быть интерактивной и визуально привлекательной, с сочетанием 
+                        parallax-эффектов, 3D-анимаций и других визуальных компонентов:
+                    </p>
+                    
+                    <h4 class="font-semibold text-gray-800 mb-3">Структура проекта:</h4>
+                    <ul class="list-disc list-inside text-gray-700 space-y-2 mb-4">
+                        <li><strong>Hero секция</strong> — с parallax-фоном и анимированным заголовком</li>
+                        <li><strong>О нас</strong> — с 3D-карточками команды</li>
+                        <li><strong>Услуги</strong> — с интерактивными карточками с hover-эффектами</li>
+                        <li><strong>Портфолио</strong> — с галереей с 3D-эффектами</li>
+                        <li><strong>Контакты</strong> — с анимированным контактным блоком</li>
+                    </ul>
+                    
+                    <h4 class="font-semibold text-gray-800 mb-3">Технические требования:</h4>
+                    <ul class="list-disc list-inside text-gray-700 space-y-2">
+                        <li>Использование как минимум 3 разных типов эффектов (parallax, 3D, анимации)</li>
+                        <li>Создание адаптивного дизайна для всех устройств</li>
+                        <li>Оптимизация производительности (ограничение количества тяжелых анимаций)</li>
+                        <li>Поддержка пользовательских предпочтений (prefers-reduced-motion)</li>
+                        <li>Использование CSS-переменных для темизации эффектов</li>
+                        <li>Документирование кода и объяснение использованных эффектов</li>
+                    </ul>
+                    
+                    <div class="mt-4 p-4 bg-gray-100 rounded-lg">
+                        <h4 class="font-semibold text-gray-800 mb-2">Пример структуры проекта:</h4>
+                        <div class="code-block p-4 text-white text-sm">
+                            <pre>modern-effects-project/
+├── index.html
+├── css/
+│   ├── styles.css
+│   └── animations.css
+├── js/
+│   ├── parallax.js
+│   ├── three-d.js
+│   └── animations.js
+├── assets/
+│   ├── images/
+│   └── icons/
+└── dist/
+    └── index.html</pre>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm border-l-4 border-orange-500">
+                    <h3 class="text-xl font-semibold text-orange-700 mb-4">Критерии оценки</h3>
+                    <ul class="list-disc list-inside text-gray-700 space-y-2">
+                        <li>Правильное использование Parallax-эффектов (20%)</li>
+                        <li>Правильное использование 3D-эффектов (20%)</li>
+                        <li>Использование анимаций и переходов (20%)</li>
+                        <li>Интерактивность и пользовательский опыт (15%)</li>
+                        <li>Адаптивность и кроссбраузерность (10%)</li>
+                        <li>Читаемость и структура кода (10%)</li>
+                        <li>Развертывание на GitHub Pages (5%)</li>
+                    </ul>
+                </div>
+                
+                <div id="keyword-instruction" class="mt-6 p-4 bg-gray-100 rounded-lg text-center">
+                    <p class="text-gray-700 mb-3">Хочешь получить подсказки? Введи секретное слово где угодно на странице</p>
+                    <div class="flex justify-center">
+                        <input type="text" id="secret-input-field" class="px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Введите секретное слово...">
+                    </div>
+                </div>
+                
+                <div id="solution-link-container" class="mt-6 p-4 bg-yellow-100 rounded-lg text-center hidden">
+                    <p class="text-gray-700">Нужна помощь с заданиями? <a href="../solutions/sol5.html" class="text-indigo-600 font-semibold hover:underline">Посмотреть подробные решения и объяснения</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-8 mt-12 bg-gray-800 text-white text-center">
+        <div class="max-w-6xl mx-auto px-4">
+            <p>Курс HTML и CSS, уровень 3 - Современные эффекты</p>
+            <p class="mt-2 text-gray-400">© 2025 Все права защищены</p>
+            <p class="mt-2 text-gray-400">Автор: Поливанов Евгений Дмитриевич</p>
+        </div>
+    </footer>
+
+    <script>
+        // Secret keyword functionality
+        const solutionContainer = document.getElementById('solution-link-container');
+        const keywordInstruction = document.getElementById('keyword-instruction');
+        const secretInputField = document.getElementById('secret-input-field');
+        const secretKeyword = 'Я ЛОШАРА';
+        
+        secretInputField.addEventListener('input', function(e) {
+            const inputValue = e.target.value;
+            
+            // Check if the current input matches the secret keyword (case-insensitive)
+            if (inputValue.trim().toUpperCase() === secretKeyword.toUpperCase()) {
+                solutionContainer.classList.remove('hidden');
+                keywordInstruction.classList.add('hidden');
+                e.target.value = ''; // Clear the input after successful entry
+            }
+        });
+        
+        // Initialize parallax elements
+        document.addEventListener('DOMContentLoaded', function() {
+            // Parallax effect for the main example
+            const parallaxExample = document.getElementById('parallax-example');
+            
+            window.addEventListener('scroll', function() {
+                const scrollPosition = window.pageYOffset;
+                
+                if (parallaxExample) {
+                    const layers = parallaxExample.querySelectorAll('div');
+                    layers.forEach(function(layer, index) {
+                        const speed = 0.1 * (index + 1);
+                        const yPos = -(scrollPosition * speed);
+                        layer.style.transform = 'translateY(' + yPos + 'px)';
+                    });
+                }
+                
+                // Note: The parallax elements in the practical section are code examples only,
+                // not interactive elements with IDs
+                
+                // Parallax banner effect
+                const parallaxBannerDemo = document.getElementById('parallax-banner-demo');
+                if(parallaxBannerDemo) {
+                    const bannerLayers = parallaxBannerDemo.querySelectorAll('.parallax-layer');
+                    bannerLayers.forEach(function(layer) {
+                        const speed = parseFloat(layer.getAttribute('data-speed')) || 0.1;
+                        const bannerYPos = -(scrollPosition * speed);
+                        layer.style.transform = 'translateY(' + bannerYPos + 'px)';
+                    });
+                }
+            });
+            
+            // 3D card rotation effect on hover (for lecture section)
+            const card = document.getElementById('three-d-card');
+            if(card) {
+                card.addEventListener('mouseenter', function() {
+                    this.style.transform = 'rotateY(45deg)';
+                });
+                
+                card.addEventListener('mouseleave', function() {
+                    this.style.transform = 'rotateY(0deg)';
+                });
+            }
+            
+            // 3D cube rotation effect on hover (for lecture section)
+            const cube = document.getElementById('demo-cube');
+            if(cube) {
+                cube.addEventListener('mouseenter', function() {
+                    this.style.transform = 'rotateX(25deg) rotateY(25deg)';
+                });
+                
+                cube.addEventListener('mouseleave', function() {
+                    this.style.transform = 'rotateX(0) rotateY(0)';
+                });
+            }
+        });
+    </script>
+</body>
+</html>

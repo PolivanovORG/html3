@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Полезные ресурсы для фронтенд-разработчика</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+        }
+        .category-card {
+            transition: all 0.3s ease;
+            border-left: 4px solid transparent;
+        }
+        .category-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+            border-left-color: #3b82f6;
+        }
+        .resource-card {
+            transition: all 0.3s ease;
+            background: linear-gradient(135deg, #ffffff 0%, #f9fafb 100%);
+        }
+        .resource-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+        .tech-icon {
+            width: 48px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        .floating-element {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <div class="max-w-7xl mx-auto px-4 py-12">
+        <!-- Header -->
+        <header class="text-center mb-16">
+            <div class="flex justify-center mb-6">
+                <div class="w-24 h-24 rounded-full bg-gradient-to-br from-blue-500 to-indigo-600 flex items-center justify-center text-white text-4xl font-bold floating-element">
+                    📚
+                </div>
+            </div>
+            <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">Полезные ресурсы для фронтенд-разработчика</h1>
+            <p class="text-xl text-gray-700 max-w-3xl mx-auto">
+                Сборник из 20 самых полезных и актуальных ресурсов для фронтенд-разработчика в 2025 году
+            </p>
+        </header>
+
+        <!-- Categories -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-900">Категории ресурсов</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="category-card bg-white rounded-2xl p-6 shadow-lg">
+                    <div class="tech-icon bg-blue-100 text-blue-600 mx-auto">💻</div>
+                    <h3 class="text-xl font-bold text-center mb-2">Основные технологии</h3>
+                    <p class="text-gray-600 text-center">Фреймворки и библиотеки для разработки</p>
+                </div>
+                
+                <div class="category-card bg-white rounded-2xl p-6 shadow-lg">
+                    <div class="tech-icon bg-green-100 text-green-600 mx-auto">🛠️</div>
+                    <h3 class="text-xl font-bold text-center mb-2">Инструменты разработки</h3>
+                    <p class="text-gray-600 text-center">Редакторы, браузеры, отладка</p>
+                </div>
+                
+                <div class="category-card bg-white rounded-2xl p-6 shadow-lg">
+                    <div class="tech-icon bg-purple-100 text-purple-600 mx-auto">⚡</div>
+                    <h3 class="text-xl font-bold text-center mb-2">Производительность</h3>
+                    <p class="text-gray-600 text-center">Анализ и оптимизация</p>
+                </div>
+                
+                <div class="category-card bg-white rounded-2xl p-6 shadow-lg">
+                    <div class="tech-icon bg-yellow-100 text-yellow-600 mx-auto">🎓</div>
+                    <h3 class="text-xl font-bold text-center mb-2">Обучение и практика</h3>
+                    <p class="text-gray-600 text-center">Курсы и задания</p>
+                </div>
+                
+                <div class="category-card bg-white rounded-2xl p-6 shadow-lg">
+                    <div class="tech-icon bg-red-100 text-red-600 mx-auto">🎨</div>
+                    <h3 class="text-xl font-bold text-center mb-2">Дизайн и компоненты</h3>
+                    <p class="text-gray-600 text-center">Инструменты и библиотеки</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resources -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-900">Список ресурсов</h2>
+            
+            <!-- Category 1: Основные технологии и фреймворки -->
+            <div class="mb-12">
+                <h3 class="text-2xl font-bold mb-6 text-blue-700 border-b-2 border-blue-200 pb-2">Основные технологии и фреймворки</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <a href="https://developer.mozilla.org/" target="_blank" class="resource-card rounded-xl p-6 block hover:scale-105">
+                        <div class="flex items-start">
+                            <div class="tech-icon bg-orange-100 text-orange-600 mr-4">📖</div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-2">MDN Web Docs</h4>
+                                <p class="text-gray-600 text-sm">Авторитетная документация по HTML, CSS, JavaScript и веб-API</p>
+                            </div>
+                        </div>
+                    </a>
+                    
+                    <a href="https://react.dev/" target="_blank" class="resource-card rounded-xl p-6 block hover:scale-105">
+                        <div class="flex items-start">
+                            <div class="tech-icon bg-blue-100 text-blue-600 mr-4">⚛️</div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-2">React</h4>
+                                <p class="text-gray-600 text-sm">Официальный сайт библиотеки от Meta</p>
+                            </div>
+                        </div>
+                    </a>
+                    
+                    <a href="https://vuejs.org/" target="_blank" class="resource-card rounded-xl p-6 block hover:scale-105">
+                        <div class="flex items-start">
+                            <div class="tech-icon bg-green-100 text-green-600 mr-4">🟢</div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-2">Vue.js</h4>
+                                <p class="text-gray-600 text-sm">Прогрессивный фреймворк для создания UI</p>
+                            </div>
+                        </div>
+                    </a>
+                    
+                    <a href="https://angular.io/" target="_blank" class="resource-card rounded-xl p-6 block hover:scale-105">
+                        <div class="flex items-start">
+                            <div class="tech-icon bg-red-100 text-red-600 mr-4">🅰️</div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-2">Angular</h4>
+                                <p class="text-gray-600 text-sm">Платформа от Google для масштабных приложений</p>
+                            </div>
+                        </div>
+                    </a>
+                    
+                    <a href="https://svelte.dev/" target="_blank" class="resource-card rounded-xl p-6 block hover:scale-105">
+                        <div class="flex items-start">
+                            <div class="tech-icon bg-orange-100 text-orange-600 mr-4">🔵</div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-2">Svelte</h4>
+                                <p class="text-gray-600 text-sm">Компилятор, который превращает компоненты в чистый JavaScript</p>
+                            </div>
+                        </div>
+                    </a>
+                    
+                    <a href="https://www.solidjs.com/" target="_blank" class="resource-card rounded-xl p-6 block hover:scale-105">
+                        <div class="flex items-start">
+                            <div class="tech-icon bg-blue-100 text-blue-600 mr-4">🔷</div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-2">Solid.js</h4>
+                                <p class="text-gray-600 text-sm">Реактивный фреймворк с высокой производительностью</p>
+                            </div>
+                        </div>
+                    </a>
+                    
+                    <a href="https://qwik.builder.io/" target="_blank" class="resource-card rounded-xl p-6 block hover:scale-105">
+                        <div class="flex items-start">
+                            <div class="tech-icon bg-purple-100 text-purple-600 mr-4">⚡</div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-2">Qwik</h4>
+                                <p class="text-gray-600 text-sm">Фреймворк, оптимизированный под мгновенную загрузку</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Category 2: Инструменты разработки -->
+            <div class="mb-12">
+                <h3 class="text-2xl font-bold mb-6 text-green-700 border-b-2 border-green-200 pb-2">Инструменты разработки</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <a href="https://code.visualstudio.com/" target="_blank" class="resource-card rounded-xl p-6 block hover:scale-105">
+                        <div class="flex items-start">
+                            <div class="tech-icon bg-blue-100 text-blue-600 mr-4">📝</div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-2">Visual Studio Code</h4>
+                                <p class="text-gray-600 text-sm">Мощный редактор кода от Microsoft</p>
+                            </div>
+                        </div>
+                    </a>
+                    
+                    <a href="https://github.com/" target="_blank" class="resource-card rounded-xl p-6 block hover:scale-105">
+                        <div class="flex items-start">
+                            <div class="tech-icon bg-gray-100 text-gray-600 mr-4">🐙</div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-2">GitHub</h4>
+                                <p class="text-gray-600 text-sm">Платформа для хостинга и совместной работы над кодом</p>
+                            </div>
+                        </div>
+                    </a>
+                    
+                    <a href="https://developer.chrome.com/docs/devtools/" target="_blank" class="resource-card rounded-xl p-6 block hover:scale-105">
+                        <div class="flex items-start">
+                            <div class="tech-icon bg-blue-100 text-blue-600 mr-4">🔍</div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-2">Chrome DevTools</h4>
+                                <p class="text-gray-600 text-sm">Встроенные инструменты отладки в браузере Chrome</p>
+                            </div>
+                        </div>
+                    </a>
+                    
+                    <a href="https://react-devtools.dev/" target="_blank" class="resource-card rounded-xl p-6 block hover:scale-105">
+                        <div class="flex items-start">
+                            <div class="tech-icon bg-blue-100 text-blue-600 mr-4">🔧</div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-2">React Developer Tools</h4>
+                                <p class="text-gray-600 text-sm">Расширение для отладки React-приложений</p>
+                            </div>
+                        </div>
+                    </a>
+                    
+                    <a href="https://responsively.app/" target="_blank" class="resource-card rounded-xl p-6 block hover:scale-105">
+                        <div class="flex items-start">
+                            <div class="tech-icon bg-purple-100 text-purple-600 mr-4">📱</div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-2">Responsively App</h4>
+                                <p class="text-gray-600 text-sm">Бесплатный инструмент для адаптивной вёрстки в реальном времени</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Category 3: Производительность и анализ -->
+            <div class="mb-12">
+                <h3 class="text-2xl font-bold mb-6 text-purple-700 border-b-2 border-purple-200 pb-2">Производительность и анализ</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <a href="https://pagespeed.web.dev/" target="_blank" class="resource-card rounded-xl p-6 block hover:scale-105">
+                        <div class="flex items-start">
+                            <div class="tech-icon bg-red-100 text-red-600 mr-4">📊</div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-2">PageSpeed Insights</h4>
+                                <p class="text-gray-600 text-sm">Анализ производительности сайта от Google</p>
+                            </div>
+                        </div>
+                    </a>
+                    
+                    <a href="https://web.dev/" target="_blank" class="resource-card rounded-xl p-6 block hover:scale-105">
+                        <div class="flex items-start">
+                            <div class="tech-icon bg-green-100 text-green-600 mr-4">🌐</div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-2">Web.dev</h4>
+                                <p class="text-gray-600 text-sm">Ресурс Google по современным веб-стандартам, PWA, доступности и оптимизации</p>
+                            </div>
+                        </div>
+                    </a>
+                    
+                    <a href="https://developer.chrome.com/docs/lighthouse/overview/" target="_blank" class="resource-card rounded-xl p-6 block hover:scale-105">
+                        <div class="flex items-start">
+                            <div class="tech-icon bg-yellow-100 text-yellow-600 mr-4">💡</div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-2">Lighthouse</h4>
+                                <p class="text-gray-600 text-sm">Инструмент аудита качества веб-страниц (встроен в DevTools)</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Category 4: Обучение и практика -->
+            <div class="mb-12">
+                <h3 class="text-2xl font-bold mb-6 text-yellow-700 border-b-2 border-yellow-200 pb-2">Обучение и практика</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <a href="https://www.freecodecamp.org/" target="_blank" class="resource-card rounded-xl p-6 block hover:scale-105">
+                        <div class="flex items-start">
+                            <div class="tech-icon bg-green-100 text-green-600 mr-4">🎓</div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-2">freeCodeCamp</h4>
+                                <p class="text-gray-600 text-sm">Бесплатные интерактивные курсы по веб-разработке</p>
+                            </div>
+                        </div>
+                    </a>
+                    
+                    <a href="https://www.frontendmentor.io/" target="_blank" class="resource-card rounded-xl p-6 block hover:scale-105">
+                        <div class="flex items-start">
+                            <div class="tech-icon bg-blue-100 text-blue-600 mr-4">🎯</div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-2">Frontend Mentor</h4>
+                                <p class="text-gray-600 text-sm">Платформа с реальными макетами для практики HTML/CSS/JS</p>
+                            </div>
+                        </div>
+                    </a>
+                    
+                    <a href="https://css-tricks.com/" target="_blank" class="resource-card rounded-xl p-6 block hover:scale-105">
+                        <div class="flex items-start">
+                            <div class="tech-icon bg-purple-100 text-purple-600 mr-4">🎨</div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-2">CSS-Tricks</h4>
+                                <p class="text-gray-600 text-sm">Статьи, гайды и эксперименты по CSS и вёрстке</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Category 5: Дизайн и компоненты -->
+            <div class="mb-12">
+                <h3 class="text-2xl font-bold mb-6 text-red-700 border-b-2 border-red-200 pb-2">Дизайн и компоненты</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <a href="https://www.figma.com/" target="_blank" class="resource-card rounded-xl p-6 block hover:scale-105">
+                        <div class="flex items-start">
+                            <div class="tech-icon bg-pink-100 text-pink-600 mr-4">🎨</div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-2">Figma</h4>
+                                <p class="text-gray-600 text-sm">Инструмент для дизайна и прототипирования, активно используемый фронтендерами</p>
+                            </div>
+                        </div>
+                    </a>
+                    
+                    <a href="https://tailwindcss.com/" target="_blank" class="resource-card rounded-xl p-6 block hover:scale-105">
+                        <div class="flex items-start">
+                            <div class="tech-icon bg-blue-100 text-blue-600 mr-4">🔷</div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-2">Tailwind CSS</h4>
+                                <p class="text-gray-600 text-sm">Utility-first CSS-фреймворк для быстрой стилизации</p>
+                            </div>
+                        </div>
+                    </a>
+                    
+                    <a href="https://www.radix-ui.com/" target="_blank" class="resource-card rounded-xl p-6 block hover:scale-105">
+                        <div class="flex items-start">
+                            <div class="tech-icon bg-green-100 text-green-600 mr-4">🧩</div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-2">Radix UI</h4>
+                                <p class="text-gray-600 text-sm">Библиотека нестилизованных, доступных компонентов для React</p>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="text-center text-gray-600 py-8">
+            <p class="mb-4">Эти ресурсы охватывают всё — от фундаментальных знаний до передовых инструментов и сообществ</p>
+            <p>Активно используются фронтенд-разработчиками в 2025 году</p>
+            <p class="mt-4 text-sm">© 2025 Полезные ресурсы для фронтенд-разработчика</p>
+        </footer>
+    </div>
+</body>
+</html>

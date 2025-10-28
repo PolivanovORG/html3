@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тема 6: Индивидуальный проект - Лекция и Практика</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="../styles/common.css" rel="stylesheet">
+    <style>
+        /* Theme-specific styles */
+        .lecture-section {
+            background: linear-gradient(135deg, #e0e7ff 0%, #c7d2fe 100%);
+        }
+        .practice-section {
+            background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%);
+        }
+        .project-card {
+            transition: all 0.3s ease;
+            border-left: 4px solid transparent;
+        }
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+            border-left-color: #4f46e5;
+        }
+        .criterion-item {
+            position: relative;
+            padding-left: 1.5rem;
+        }
+        .criterion-item:before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: #4f46e5;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50 text-gray-800">
+    <!-- Header -->
+    <header class="bg-white shadow-sm py-6">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex items-center justify-between">
+                <div>
+                    <h1 class="text-2xl font-bold text-gray-900">Индивидуальный проект</h1>
+                    <p class="text-gray-600">Тема 6: 4 академических часа</p>
+                </div>
+                <a href="../index.html" class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition-colors">
+                    ← Назад к курсу
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 py-12">
+        <!-- Lecture Section -->
+        <section class="lecture-section rounded-2xl p-8 mb-12 shadow-lg">
+            <div class="flex items-center mb-6">
+                <div class="w-12 h-12 bg-indigo-500 rounded-full flex items-center justify-center text-white text-xl font-bold mr-4">
+                    📘
+                </div>
+                <h2 class="text-3xl font-bold text-gray-800">Лекционная часть</h2>
+            </div>
+            
+            <div class="space-y-6">
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-indigo-700 mb-4">1. Подготовка к индивидуальному проекту</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        Индивидуальный проект - это заключительная часть курса, в которой вы применяете все 
+                        изученные технологии и методы веб-разработки. Проект должен демонстрировать 
+                        понимание современных подходов к верстке, знание методологий, препроцессоров, 
+                        сеток и визуальных эффектов.
+                    </p>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-indigo-700 mb-4">2. Этапы работы над проектом</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <div class="bg-indigo-100 text-indigo-800 rounded-full w-8 h-8 flex items-center justify-center font-bold mr-3 flex-shrink-0">1</div>
+                            <div>
+                                <h4 class="font-semibold">Определение концепции проекта</h4>
+                                <p class="text-gray-700">Формулировка цели, задач, целевой аудитории и основного функционала</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-indigo-100 text-indigo-800 rounded-full w-8 h-8 flex items-center justify-center font-bold mr-3 flex-shrink-0">2</div>
+                            <div>
+                                <h4 class="font-semibold">Создание прототипа и макета</h4>
+                                <p class="text-gray-700">Разработка структуры, навигации и визуального оформления</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-indigo-100 text-indigo-800 rounded-full w-8 h-8 flex items-center justify-center font-bold mr-3 flex-shrink-0">3</div>
+                            <div>
+                                <h4 class="font-semibold">Разработка верстки</h4>
+                                <p class="text-gray-700">Создание адаптивной и семантически правильной верстки с использованием изученных технологий</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-indigo-100 text-indigo-800 rounded-full w-8 h-8 flex items-center justify-center font-bold mr-3 flex-shrink-0">4</div>
+                            <div>
+                                <h4 class="font-semibold">Добавление интерактивности</h4>
+                                <p class="text-gray-700">Внедрение визуальных эффектов и анимаций</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-indigo-100 text-indigo-800 rounded-full w-8 h-8 flex items-center justify-center font-bold mr-3 flex-shrink-0">5</div>
+                            <div>
+                                <h4 class="font-semibold">Тестирование и оптимизация</h4>
+                                <p class="text-gray-700">Проверка кроссбраузерности, производительности и доступности</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-indigo-700 mb-4">3. Требования к проекту</h3>
+                    <ul class="list-disc list-inside text-gray-700 space-y-2">
+                        <li><strong>Адаптивность</strong> — корректное отображение на устройствах с разным размером экрана</li>
+                        <li><strong>Семантичность</strong> — использование правильных HTML-тегов для структуры страницы</li>
+                        <li><strong>Современные технологии</strong> — применение CSS Grid, Flexbox, препроцессоров или фреймворков</li>
+                        <li><strong>Методологии</strong> — использование БЭМ или других методологий для структурирования кода</li>
+                        <li><strong>Визуальные эффекты</strong> — использование анимаций, параллакса или 3D-эффектов</li>
+                        <li><strong>Качество кода</strong> — чистота, комментарии и следование стандартам</li>
+                        <li><strong>Производительность</strong> — оптимизация для быстрой загрузки</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-indigo-700 mb-4">4. Оценка проекта</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="bg-gray-100 p-4 rounded-lg">
+                            <h4 class="font-semibold text-indigo-700 mb-2">Технические критерии</h4>
+                            <ul class="text-gray-700 space-y-1 text-sm">
+                                <li>• Качество верстки (15%)</li>
+                                <li>• Адаптивность (15%)</li>
+                                <li>• Использование методологий (10%)</li>
+                                <li>• Применение технологий (15%)</li>
+                                <li>• Визуальные эффекты (10%)</li>
+                            </ul>
+                        </div>
+                        <div class="bg-gray-100 p-4 rounded-lg">
+                            <h4 class="font-semibold text-indigo-700 mb-2">Функциональные критерии</h4>
+                            <ul class="text-gray-700 space-y-1 text-sm">
+                                <li>• Удобство использования (10%)</li>
+                                <li>• Дизайн и оформление (10%)</li>
+                                <li>• Оригинальность (5%)</li>
+                                <li>• Документация (5%)</li>
+                                <li>• Защита проекта (5%)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Practice Section -->
+        <section class="practice-section rounded-2xl p-8 shadow-lg">
+            <div class="flex items-center mb-6">
+                <div class="w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center text-white text-xl font-bold mr-4">
+                    🛠️
+                </div>
+                <h2 class="text-3xl font-bold text-gray-800">Практическая работа</h2>
+            </div>
+            
+            <div class="space-y-6">
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-blue-700 mb-4">Цель практической работы</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        Разработать полноценный веб-проект, демонстрирующий все изученные технологии 
+                        и методы веб-разработки. Проект должен быть реализован индивидуально и 
+                        включать адаптивный дизайн, современные подходы к верстке и визуальные эффекты.
+                    </p>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-blue-700 mb-4">Темы индивидуальных проектов</h3>
+                    <p class="text-gray-700 mb-4">Выберите одну из следующих тем для своего индивидуального проекта:</p>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="project-card bg-white rounded-xl p-6 shadow-md">
+                            <h4 class="font-semibold text-lg mb-2 text-blue-800">Лендинг для стартапа</h4>
+                            <p class="text-gray-700 mb-3">Одностраничный сайт для представления стартап-проекта с акцентом на продажу идеи.</p>
+                            <ul class="text-sm text-gray-700 space-y-1">
+                                <li class="criterion-item">Адаптивный дизайн для всех устройств</li>
+                                <li class="criterion-item">Современные анимации и эффекты</li>
+                                <li class="criterion-item">Компоненты: заголовок, преимущества, галерея, форма обратной связи</li>
+                                <li class="criterion-item">Использование CSS-фреймворка (Bootstrap, Foundation, Tailwind)</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="project-card bg-white rounded-xl p-6 shadow-md">
+                            <h4 class="font-semibold text-lg mb-2 text-blue-800">Портфолио дизайнера</h4>
+                            <p class="text-gray-700 mb-3">Персональный сайт для портфолио графического дизайнера, UI/UX дизайнера или иллюстратора.</p>
+                            <ul class="text-sm text-gray-700 space-y-1">
+                                <li class="criterion-item">Использование CSS Grid для галереи работ</li>
+                                <li class="criterion-item">Анимации при наведении на элементы</li>
+                                <li class="criterion-item">Секции: о себе, работы, контакты</li>
+                                <li class="criterion-item">Индивидуальная стилизация без фреймворков</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="project-card bg-white rounded-xl p-6 shadow-md">
+                            <h4 class="font-semibold text-lg mb-2 text-blue-800">Корпоративный сайт</h4>
+                            <p class="text-gray-700 mb-3">Многостраничный сайт для компании с несколькими отделами и услугами.</p>
+                            <ul class="text-sm text-gray-700 space-y-1">
+                                <li class="criterion-item">Множество страниц с навигацией</li>
+                                <li class="criterion-item">Использование БЭМ методологии</li>
+                                <li class="criterion-item">Разделы: главная, услуги, о компании, контакты, блог</li>
+                                <li class="criterion-item">Параллакс-эффекты и анимации</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="project-card bg-white rounded-xl p-6 shadow-md">
+                            <h4 class="font-semibold text-lg mb-2 text-blue-800">Мини-магазин</h4>
+                            <p class="text-gray-700 mb-3">Сайт-каталог с возможностью просмотра товаров и добавления в "корзину".</p>
+                            <ul class="text-sm text-gray-700 space-y-1">
+                                <li class="criterion-item">Адаптивная сетка товаров</li>
+                                <li class="criterion-item">Интерактивные элементы (фильтры, сортировка)</li>
+                                <li class="criterion-item">Секции: каталог, корзина, описание товара</li>
+                                <li class="criterion-item">Использование CSS-препроцессора (Sass, Less, Stylus)</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="project-card bg-white rounded-xl p-6 shadow-md">
+                            <h4 class="font-semibold text-lg mb-2 text-blue-800">Персональный блог</h4>
+                            <p class="text-gray-700 mb-3">Сайт для публикации статей с категориями, тегами и навигацией.</p>
+                            <ul class="text-sm text-gray-700 space-y-1">
+                                <li class="criterion-item">Структура с постами и комментариями</li>
+                                <li class="criterion-item">Адаптивная сетка для статей</li>
+                                <li class="criterion-item">Секции: главная, категории, профиль автора</li>
+                                <li class="criterion-item">Использование методологии ООCSS</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="project-card bg-white rounded-xl p-6 shadow-md">
+                            <h4 class="font-semibold text-lg mb-2 text-blue-800">Медицинский портал</h4>
+                            <p class="text-gray-700 mb-3">Информационный ресурс для пациентов с разделами статей и каталогом врачей.</p>
+                            <ul class="text-sm text-gray-700 space-y-1">
+                                <li class="criterion-item">Комплексная навигация по разделам</li>
+                                <li class="criterion-item">Поиск по базе знаний</li>
+                                <li class="criterion-item">Секции: главная, статьи, врачи, услуги</li>
+                                <li class="criterion-item">Высокая доступность и семантика</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-blue-700 mb-4">Единые критерии оценки проектов</h3>
+                    <div class="space-y-4">
+                        <div class="p-4 bg-gray-100 rounded-lg">
+                            <h4 class="font-semibold text-gray-800 mb-2">Технические требования (70%)</h4>
+                            <ul class="list-disc list-inside text-gray-700 space-y-1">
+                                <li><strong>Адаптивность и кроссбраузерность (15%)</strong> — корректное отображение на основных браузерах и устройствах</li>
+                                <li><strong>Семантическая верстка (10%)</strong> — правильное использование HTML-тегов для структуры страницы</li>
+                                <li><strong>Использование методологий (10%)</strong> — применение БЭМ, ООCSS или других подходов к организации кода</li>
+                                <li><strong>Применение технологий (15%)</strong> — использование CSS Grid, Flexbox, препроцессоров или фреймворков</li>
+                                <li><strong>Визуальные эффекты (10%)</strong> — реализация анимаций, параллакса, 3D-эффектов</li>
+                                <li><strong>Оптимизация и производительность (10%)</strong> — минификация, оптимизация изображений, быстрая загрузка</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-gray-100 rounded-lg">
+                            <h4 class="font-semibold text-gray-800 mb-2">Функциональные требования (20%)</h4>
+                            <ul class="list-disc list-inside text-gray-700 space-y-1">
+                                <li><strong>Удобство использования (10%)</strong> — интуитивная навигация, понятная структура</li>
+                                <li><strong>Дизайн и оформление (10%)</strong> — эстетичность, цветовая гармония, типографика</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="p-4 bg-gray-100 rounded-lg">
+                            <h4 class="font-semibold text-gray-800 mb-2">Дополнительные требования (10%)</h4>
+                            <ul class="list-disc list-inside text-gray-700 space-y-1">
+                                <li><strong>Оригинальность решения (5%)</strong> — нестандартный подход к реализации проекта</li>
+                                <li><strong>Документация (3%)</strong> — README файл с описанием проекта, технологий и запуска</li>
+                                <li><strong>Презентация проекта (2%)</strong> — устная защита с демонстрацией возможностей</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-blue-700 mb-4">Рекомендации по выполнению проекта</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="bg-indigo-50 p-4 rounded-lg">
+                            <h4 class="font-semibold text-indigo-700 mb-2">План выполнения</h4>
+                            <ol class="list-decimal list-inside text-gray-700 space-y-1">
+                                <li>Выбор темы и анализ конкурентов</li>
+                                <li>Создание прототипа и макета</li>
+                                <li>Разработка структуры HTML</li>
+                                <li>Верстка основных блоков</li>
+                                <li>Адаптивность и кроссбраузерность</li>
+                                <li>Добавление эффектов и анимаций</li>
+                                <li>Тестирование и финальная доработка</li>
+                            </ol>
+                        </div>
+                        
+                        <div class="bg-blue-50 p-4 rounded-lg">
+                            <h4 class="font-semibold text-blue-700 mb-2">Советы по качеству</h4>
+                            <ul class="list-disc list-inside text-gray-700 space-y-1">
+                                <li>Регулярное тестирование на разных устройствах</li>
+                                <li>Использование систем контроля версий (Git)</li>
+                                <li>Следование принципам доступности (a11y)</li>
+                                <li>Чистый и читаемый код с комментариями</li>
+                                <li>Оптимизация размера файлов и скорости загрузки</li>
+                                <li>Тестирование доступности для пользователей с ОВЗ</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm border-l-4 border-blue-500">
+                    <h3 class="text-xl font-semibold text-blue-700 mb-4">Критерии сдачи проекта</h3>
+                    <ul class="list-disc list-inside text-gray-700 space-y-2">
+                        <li>Работающий проект, размещенный на GitHub Pages или другом хостинге</li>
+                        <li>Исходный код с комментариями в репозитории GitHub</li>
+                        <li>README файл с описанием проекта, использованных технологий и инструкцией по запуску</li>
+                        <li>Демонстрация проекта преподавателю с объяснением реализованных функций</li>
+                        <li>Ответы на вопросы о примененных технологиях и подходах</li>
+                    </ul>
+                </div>
+                
+                <div id="keyword-instruction" class="mt-6 p-4 bg-gray-100 rounded-lg text-center">
+                    <p class="text-gray-700 mb-3">Хочешь получить подсказки? Введи секретное слово где угодно на странице</p>
+                    <div class="flex justify-center">
+                        <input type="text" id="secret-input-field" class="px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Введите секретное слово...">
+                    </div>
+                </div>
+                
+                <div id="solution-link-container" class="mt-6 p-4 bg-yellow-100 rounded-lg text-center hidden">
+                    <p class="text-gray-700">Нужна помощь с проектом? <a href="../solutions/web_resume.html" class="text-indigo-600 font-semibold hover:underline">Посмотреть портфолио автора курса</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-8 mt-12 bg-gray-800 text-white text-center">
+        <div class="max-w-6xl mx-auto px-4">
+            <p>Курс HTML и CSS, уровень 3 - Индивидуальный проект</p>
+            <p class="mt-2 text-gray-400">© 2025 Все права защищены</p>
+            <p class="mt-2 text-gray-400">Автор: Поливанов Евгений Дмитриевич</p>
+        </div>
+    </footer>
+
+    <script>
+        // Secret keyword functionality
+        const solutionContainer = document.getElementById('solution-link-container');
+        const keywordInstruction = document.getElementById('keyword-instruction');
+        const secretInputField = document.getElementById('secret-input-field');
+        //const secretKeyword = 'Я ЛОШАРА';
+        
+        const secretKeyword = 'ЛЕГЕНДА';
+        
+        secretInputField.addEventListener('input', function(e) {
+            const inputValue = e.target.value;
+            
+            // Check if the current input matches the secret keyword (case-insensitive)
+            if (inputValue.trim().toUpperCase() === secretKeyword.toUpperCase()) {
+                solutionContainer.classList.remove('hidden');
+                keywordInstruction.classList.add('hidden');
+                e.target.value = ''; // Clear the input after successful entry
+            }
+        });
+    </script>
+</body>
+</html>

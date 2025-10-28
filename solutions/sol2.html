@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Решения и Подсказки - Задания по Препроцессорам</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .code-block {
+            background-color: #1e293b;
+            border-radius: 0.5rem;
+            font-family: 'Courier New', monospace;
+            overflow-x: auto;
+        }
+        .solution-section {
+            background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+            border-left: 4px solid #f59e0b;
+        }
+        .hint-box {
+            background: #dbeafe;
+            border-radius: 0.5rem;
+            padding: 1rem;
+            margin: 1rem 0;
+            border-left: 4px solid #3b82f6;
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50 text-gray-800">
+    <!-- Header -->
+    <header class="bg-white shadow-sm py-6">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex items-center justify-between">
+                <div>
+                    <h1 class="text-2xl font-bold text-gray-900">Решения и Подсказки - Задания по Препроцессорам</h1>
+                    <p class="text-gray-600">Подробные решения для практических заданий темы 2</p>
+                </div>
+                <a href="../pages/theme2.html" class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition-colors">
+                    ← Назад к заданиям
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 py-12">
+        <div class="text-center mb-10">
+            <h2 class="text-3xl font-bold text-gray-800 mb-4">Подробные решения заданий по препроцессорам</h2>
+            <p class="text-lg text-gray-600">Здесь вы найдете готовые решения и пояснения ко всем трем заданиям</p>
+        </div>
+
+        <!-- Solution 1 -->
+        <section class="solution-section rounded-2xl p-8 mb-12 shadow-lg">
+            <div class="flex items-center mb-6">
+                <div class="w-12 h-12 bg-amber-500 rounded-full flex items-center justify-center text-white text-xl font-bold mr-4">
+                    1
+                </div>
+                <h2 class="text-2xl font-bold text-gray-800">Решение Задания 1: Работа с Pug</h2>
+            </div>
+            
+            <div class="space-y-6">
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-amber-700 mb-4">Полный пример Pug структуры:</h3>
+                    <div class="code-block p-4 text-white text-sm mb-4">
+                        <pre>doctype html
+html(lang='ru')
+  head
+    meta(charset='UTF-8')
+    meta(name='viewport', content='width=device-width, initial-scale=1.0')
+    title Пример Pug
+    link(rel='stylesheet', href='styles.css')
+  
+  body
+    // Шапка сайта
+    header.header
+      .container
+        .header-content
+          h1.logo #{siteName || 'Мой сайт'}
+          nav.nav
+            ul.nav-list
+              each item in ['Главная', 'О нас', 'Контакты']
+                li.nav-item
+                  a(href='/#{item.toLowerCase()}')= item
+    
+    main.main
+      // Карточки товаров
+      .products-grid
+        mixin product-card(title, price, image, id)
+          .product-card(id=id)
+            img.product-image(src=image, alt=title)
+            .product-info
+              h3.product-title= title
+              .product-price= price
+              button.btn Add to Cart
+        
+        // Использование миксина для нескольких карточек
+        +product-card('Товар 1', '1000 руб.', 'image1.jpg', 'prod-1')
+        +product-card('Товар 2', '2000 руб.', 'image2.jpg', 'prod-2')
+        +product-card('Товар 3', '1500 руб.', 'image3.jpg', 'prod-3')
+    
+    // Форма регистрации
+    .registration-form
+      h2 Форма регистрации
+      form(action='/register', method='post')
+        .form-group
+          label(for='username') Имя пользователя:
+          input#username(type='text', name='username', required)
+        .form-group
+          label(for='email') Email:
+          input#email(type='email', name='email', required)
+        .form-group
+          label(for='password') Пароль:
+          input#password(type='password', name='password', required)
+        button(type='submit').btn Зарегистрироваться
+    
+    footer.footer
+      .container
+        p &copy; 2025 #{siteName || 'Мой сайт'}. Все права защищены.</pre>
+                    </div>
+                    <div class="hint-box">
+                        <h4 class="font-semibold text-blue-800">Пояснения:</h4>
+                        <ul class="list-disc list-inside text-gray-700 space-y-1">
+                            <li><strong>Переменные</strong> в Pug можно использовать через #{variableName}</li>
+                            <li><strong>Миксины</strong> позволяют создавать переиспользуемые компоненты, как карточки товаров</li>
+                            <li><strong>Циклы</strong> (each) позволяют генерировать несколько элементов на основе массива</li>
+                            <li><strong>Классы</strong> задаются через точку (.), идентификаторы через решетку (#)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Solution 2 -->
+        <section class="solution-section rounded-2xl p-8 mb-12 shadow-lg">
+            <div class="flex items-center mb-6">
+                <div class="w-12 h-12 bg-amber-500 rounded-full flex items-center justify-center text-white text-xl font-bold mr-4">
+                    2
+                </div>
+                <h2 class="text-2xl font-bold text-gray-800">Решение Задания 2: Работа с SCSS</h2>
+            </div>
+            
+            <div class="space-y-6">
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-amber-700 mb-4">Файл _variables.scss:</h3>
+                    <div class="code-block p-4 text-white text-sm mb-4">
+                        <pre>// Цвета
+$primary-color: #007bff;
+$secondary-color: #6c757d;
+$success-color: #28a745;
+$warning-color: #ffc107;
+$danger-color: #dc3545;
+$light-color: #f8f9fa;
+$dark-color: #343a40;
+
+// Размеры шрифтов
+$font-size-xs: 0.75rem;
+$font-size-sm: 0.875rem;
+$font-size-base: 1rem;
+$font-size-lg: 1.125rem;
+$font-size-xl: 1.25rem;
+$font-size-2xl: 1.5rem;
+$font-size-3xl: 1.875rem;
+
+// Отступы
+$spacer: 1rem;
+$spacer-0: 0;
+$spacer-1: $spacer * 0.25;
+$spacer-2: $spacer * 0.5;
+$spacer-3: $spacer;
+$spacer-4: $spacer * 1.5;
+$spacer-5: $spacer * 3;
+
+// Радиусы скругления
+$border-radius: 0.25rem;
+$border-radius-lg: 0.5rem;
+$border-radius-sm: 0.2rem;
+
+// Тени
+$box-shadow-sm: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+$box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+$box-shadow-lg: 0 1rem 3rem rgba(0, 0, 0, 0.175);</pre>
+                    </div>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-amber-700 mb-4">Файл _mixins.scss:</h3>
+                    <div class="code-block p-4 text-white text-sm mb-4">
+                        <pre>// Адаптивные точки останова
+@mixin responsive-breakpoint($size) {
+  @if $size == xs {
+    @media (max-width: 575.98px) { @content; }
+  }
+  @else if $size == sm {
+    @media (max-width: 767.98px) { @content; }
+  }
+  @else if $size == md {
+    @media (max-width: 991.98px) { @content; }
+  }
+  @else if $size == lg {
+    @media (max-width: 1199.98px) { @content; }
+  }
+  @else if $size == xl {
+    @media (min-width: 1200px) { @content; }
+  }
+}
+
+// Кнопки
+@mixin button-style($bg-color, $text-color: white, $border-color: $bg-color) {
+  display: inline-block;
+  padding: $spacer-2 $spacer-4;
+  background-color: $bg-color;
+  color: $text-color;
+  border: 1px solid $border-color;
+  border-radius: $border-radius;
+  text-decoration: none;
+  font-weight: 500;
+  cursor: pointer;
+  
+  &:hover {
+    background-color: darken($bg-color, 10%);
+    border-color: darken($border-color, 10%);
+    transform: translateY(-2px);
+    box-shadow: $box-shadow;
+  }
+  
+  &:active {
+    transform: translateY(0);
+  }
+}
+
+// Карточки
+@mixin card-style($padding: $spacer-3, $radius: $border-radius) {
+  background: white;
+  border-radius: $radius;
+  padding: $padding;
+  box-shadow: $box-shadow-sm;
+  transition: box-shadow 0.3s ease;
+  
+  &:hover {
+    box-shadow: $box-shadow;
+  }
+}
+
+// Адаптивная сетка
+@mixin responsive-grid($min-width: 250px, $gap: $spacer-2) {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax($min-width, 1fr));
+  gap: $gap;
+}</pre>
+                    </div>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-amber-700 mb-4">Основной файл стилей styles.scss:</h3>
+                    <div class="code-block p-4 text-white text-sm mb-4">
+                        <pre>// Импорт переменных и миксинов
+@import 'variables';
+@import 'mixins';
+
+// Стили страницы
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: $dark-color;
+  margin: 0;
+  padding: 0;
+}
+
+// Навигация
+.navigation {
+  background: $primary-color;
+  padding: $spacer-2 0;
+  
+  &__list {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    
+    &__item {
+      margin: 0 $spacer-2;
+      
+      &__link {
+        color: white;
+        text-decoration: none;
+        padding: $spacer-1 $spacer-2;
+        border-radius: $border-radius;
+        transition: background-color 0.3s;
+        
+        &:hover {
+          background-color: rgba(white, 0.2);
+        }
+      }
+    }
+  }
+  
+  @include responsive-breakpoint(sm) {
+    &__list {
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+}
+
+// Карточки
+.product-card {
+  @include card-style($spacer-3, $border-radius-lg);
+  
+  &__image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: $border-radius;
+  }
+  
+  &__title {
+    font-size: $font-size-xl;
+    margin: $spacer-2 0 $spacer-1;
+    color: $dark-color;
+  }
+  
+  &__price {
+    font-size: $font-size-lg;
+    font-weight: bold;
+    color: $success-color;
+  }
+  
+  &__button {
+    @include button-style($primary-color);
+    margin-top: $spacer-2;
+    width: 100%;
+  }
+}
+
+// Форма
+.form {
+  max-width: 500px;
+  margin: 0 auto;
+  
+  &__group {
+    margin-bottom: $spacer-3;
+    
+    &__label {
+      display: block;
+      margin-bottom: $spacer-1;
+      font-weight: 500;
+    }
+    
+    &__input {
+      width: 100%;
+      padding: $spacer-2;
+      border: 1px solid #ddd;
+      border-radius: $border-radius;
+      font-size: $font-size-base;
+      
+      &:focus {
+        outline: none;
+        border-color: $primary-color;
+        box-shadow: 0 0 0 3px rgba($primary-color, 0.2);
+      }
+    }
+  }
+  
+  &__submit-btn {
+    @include button-style($success-color);
+    padding: $spacer-2 $spacer-4;
+    font-size: $font-size-lg;
+  }
+}
+
+// Адаптивная сетка для карточек
+.card-grid {
+  @include responsive-grid(300px, $spacer-4);
+  
+  @include responsive-breakpoint(sm) {
+    grid-template-columns: 1fr;
+  }
+}</pre>
+                    </div>
+                    <div class="hint-box">
+                        <h4 class="font-semibold text-blue-800">Пояснения:</h4>
+                        <ul class="list-disc list-inside text-gray-700 space-y-1">
+                            <li><strong>Переменные</strong> позволяют централизованно управлять значениями цветов, размеров и т.д.</li>
+                            <li><strong>Миксины</strong> позволяют создавать переиспользуемые блоки стилей, как для кнопок или карточек</li>
+                            <li><strong>Вложенность</strong> позволяет логически структурировать стили с помощью амперсанда (&)</li>
+                            <li><strong>Математические операции</strong> можно использовать для рассчёта размеров: $font-size-base * 1.5</li>
+                            <li><strong>Наследование</strong> через @extend позволяет наследовать стили от других селекторов</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Solution 3 -->
+        <section class="solution-section rounded-2xl p-8 shadow-lg">
+            <div class="flex items-center mb-6">
+                <div class="w-12 h-12 bg-amber-500 rounded-full flex items-center justify-center text-white text-xl font-bold mr-4">
+                    3
+                </div>
+                <h2 class="text-2xl font-bold text-gray-800">Решение Задания 3: Комплексное задание</h2>
+            </div>
+            
+            <div class="space-y-6">
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-amber-700 mb-4">Структура проекта:</h3>
+                    <div class="code-block p-4 text-white text-sm mb-4">
+                        <pre>smartfit-landing/
+├── index.pug
+├── styles/
+│   ├── main.scss
+│   ├── _variables.scss
+│   ├── _mixins.scss
+│   ├── _base.scss
+│   ├── _header.scss
+│   ├── _hero.scss
+│   ├── _features.scss
+│   ├── _specs.scss
+│   ├── _pricing.scss
+│   ├── _testimonials.scss
+│   ├── _footer.scss
+│   └── _components.scss
+├── components/
+│   ├── header.pug
+│   ├── feature-card.pug
+│   ├── spec-table.pug
+│   ├── pricing-plan.pug
+│   ├── testimonial.pug
+│   └── footer.pug
+├── assets/
+│   ├── images/
+│   │   ├── hero-image.jpg
+│   │   ├── feature-icons/
+│   │   └── logo.png
+│   └── fonts/
+└── dist/
+    ├── index.html
+    └── styles.css</pre>
+                    </div>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-amber-700 mb-4">Пример главного Pug файла (index.pug):</h3>
+                    <div class="code-block p-4 text-white text-sm mb-4">
+                        <pre>include components/header.pug
+include components/hero.pug
+include components/features.pug
+include components/specs.pug
+include components/pricing.pug
+include components/testimonials.pug
+include components/footer.pug
+
+block scripts
+  script(src='js/main.js')</pre>
+                    </div>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-amber-700 mb-4">Пример компонента карточки функции (components/feature-card.pug):</h3>
+                    <div class="code-block p-4 text-white text-sm mb-4">
+                        <pre>mixin feature-card(icon, title, description)
+  .feature-card
+    .feature-card__icon
+      img(src=`assets/images/feature-icons/#{icon}.svg` alt=title)
+    .feature-card__content
+      h3.feature-card__title= title
+      p.feature-card__description= description
+
+// Использование
+section.features
+  .container
+    .features-grid
+      +feature-card('heart', 'Отслеживание пульса', 'Сердечно-сосудистый мониторинг в реальном времени')
+      +feature-card('sleep', 'Мониторинг сна', 'Анализ фаз сна и качества отдыха')
+      +feature-card('steps', 'Подсчет шагов', 'Точный подсчет пройденных шагов и расстояния')
+      +feature-card('workout', 'Тренировки', 'Шаблоны и отслеживание различных видов активности')</pre>
+                    </div>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-amber-700 mb-4">Пример стилей для главной страницы (styles/main.scss):</h3>
+                    <div class="code-block p-4 text-white text-sm mb-4">
+                        <pre>// Импорт файлов
+@import 'variables';
+@import 'mixins';
+@import 'base';
+@import 'header';
+@import 'hero';
+@import 'features';
+@import 'specs';
+@import 'pricing';
+@import 'testimonials';
+@import 'footer';
+@import 'components';
+
+// Адаптивная сетка для функций
+.features-grid {
+  @include responsive-grid(280px, $spacer-4);
+  margin: $spacer-5 0;
+  
+  @include responsive-breakpoint(md) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  @include responsive-breakpoint(sm) {
+    grid-template-columns: 1fr;
+  }
+}
+
+// Адаптивная сетка для тарифов
+.pricing-grid {
+  @include responsive-grid(300px, $spacer-5);
+  margin: $spacer-5 0;
+}
+
+// Стили для слайдера отзывов
+.testimonials-slider {
+  position: relative;
+  margin: $spacer-5 0;
+  
+  .testimonial {
+    @include card-style($spacer-4, $border-radius-lg);
+    text-align: center;
+    
+    &__avatar {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin: 0 auto $spacer-2;
+    }
+    
+    &__name {
+      font-weight: bold;
+      margin-bottom: $spacer-1;
+    }
+    
+    &__position {
+      font-size: $font-size-sm;
+      color: $secondary-color;
+      margin-bottom: $spacer-2;
+    }
+    
+    &__text {
+      font-style: italic;
+      color: $dark-color;
+    }
+  }
+}</pre>
+                    </div>
+                    <div class="hint-box">
+                        <h4 class="font-semibold text-blue-800">Пояснения:</h4>
+                        <ul class="list-disc list-inside text-gray-700 space-y-1">
+                            <li>Организуйте проект по компонентам - каждый компонент в отдельном файле</li>
+                            <li>Используйте миксины для создания повторяющихся элементов интерфейса</li>
+                            <li>Создайте адаптивные сетки с помощью CSS Grid и Flexbox</li>
+                            <li>Примените модификаторы БЭМ для изменения стилей компонентов</li>
+                            <li>Используйте вложенные медиа-запросы для лучшей читаемости</li>
+                            <li>Организуйте SCSS файлы по функциональности (шапка, герой, функции и т.д.)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-8 mt-12 bg-gray-800 text-white text-center">
+        <div class="max-w-6xl mx-auto px-4">
+            <p>Курс HTML и CSS, уровень 3 - Решения по препроцессорам</p>
+            <p class="mt-2 text-gray-400">© 2025 Все права защищены</p>
+            <p class="mt-2 text-gray-400">Автор: Поливанов Евгений Дмитриевич</p>
+        </div>
+    </footer>
+</body>
+</html>

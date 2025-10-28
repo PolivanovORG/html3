@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тема 3: Макетирование GRID - Лекция и Практика</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="../styles/common.css" rel="stylesheet">
+    <style>
+        .grid-example {
+            display: grid;
+            gap: 1rem;
+            padding: 1rem;
+            border: 2px dashed #94a3b8;
+            border-radius: 0.5rem;
+            background-color: #f8fafc;
+        }
+        .grid-item {
+            background: linear-gradient(135deg, #3b82f6, #2563eb);
+            color: white;
+            padding: 1rem;
+            text-align: center;
+            border-radius: 0.25rem;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50 text-gray-800">
+    <!-- Header -->
+    <header class="bg-white shadow-sm py-6">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex items-center justify-between">
+                <div>
+                    <h1 class="text-2xl font-bold text-gray-900">Макетирование страниц при помощи модульных сеток GRID</h1>
+                    <p class="text-gray-600">Тема 3: 4 академических часа</p>
+                </div>
+                <a href="../index.html" class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition-colors">
+                    ← Назад к курсу
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 py-12">
+        <!-- Lecture Section -->
+        <section class="lecture-section rounded-2xl p-8 mb-12 shadow-lg">
+            <div class="flex items-center mb-6">
+                <div class="w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center text-white text-xl font-bold mr-4">
+                    📘
+                </div>
+                <h2 class="text-3xl font-bold text-gray-800">Лекционная часть</h2>
+            </div>
+            
+            <div class="space-y-6">
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-blue-700 mb-4">1. Введение в CSS Grid</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        CSS Grid Layout — это мощная система макета, которая позволяет создавать двумерные 
+                        сетки с точным контролем над расположением элементов. В отличие от Flexbox, 
+                        Grid работает как по горизонтали, так и по вертикали, что делает его идеальным 
+                        для создания сложных макетов страниц.
+                    </p>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-blue-700 mb-4">2. Основы CSS Grid</h3>
+                    <p class="text-gray-700 leading-relaxed mb-4">
+                        Для создания Grid-контейнера нужно установить <code class="bg-gray-100 px-1 rounded">display: grid</code> 
+                        или <code class="bg-gray-100 px-1 rounded">display: inline-grid</code> для родительского элемента.
+                    </p>
+                    <div class="code-block p-4 text-white text-sm mb-4">
+                        <pre>.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: auto;
+  gap: 20px;
+}</pre>
+                    </div>
+                    <ul class="list-disc list-inside text-gray-700 space-y-2">
+                        <li><strong>grid-template-columns</strong> — определяет количество и размер колонок</li>
+                        <li><strong>grid-template-rows</strong> — определяет количество и размер строк</li>
+                        <li><strong>gap</strong> — задает промежутки между ячейками</li>
+                        <li><strong>grid-area</strong> — определяет имя области сетки</li>
+                        <li><strong>grid-column</strong> и <strong>grid-row</strong> — определяют позиционирование элементов</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-blue-700 mb-4">3. Практические примеры Grid</h3>
+                    <p class="text-gray-700 leading-relaxed mb-4">
+                        Примеры часто используемых сеток с использованием CSS Grid:
+                    </p>
+                    
+                    <div class="grid-example mb-4" style="grid-template-columns: repeat(3, 1fr);">
+                        <div class="grid-item">1</div>
+                        <div class="grid-item">2</div>
+                        <div class="grid-item">3</div>
+                    </div>
+                    
+                    <div class="code-block p-4 text-white text-sm mb-4">
+                        <pre>/* Трехколоночная сетка */
+.three-column-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+}
+
+/* Адаптивная сетка */
+.responsive-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}</pre>
+                    </div>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-blue-700 mb-4">4. Grid Areas и сложные макеты</h3>
+                    <p class="text-gray-700 leading-relaxed mb-4">
+                        Grid Areas позволяют создавать сложные макеты, визуально задавая расположение элементов:
+                    </p>
+                    <div class="code-block p-4 text-white text-sm mb-4">
+                        <pre>.layout {
+  display: grid;
+  grid-template-areas: 
+    "header header header"
+    "sidebar main aside"
+    "footer footer footer";
+  grid-template-columns: 200px 1fr 200px;
+  grid-template-rows: 80px 1fr 60px;
+  height: 100vh;
+}
+
+.header { grid-area: header; }
+.sidebar { grid-area: sidebar; }
+.main { grid-area: main; }
+.aside { grid-area: aside; }
+.footer { grid-area: footer; }</pre>
+                    </div>
+                    <div class="grid-example mb-4" style="grid-template-areas: 'header header header' 'sidebar main aside' 'footer footer footer'; grid-template-columns: 80px 1fr 80px; grid-template-rows: 60px 1fr 40px; height: 300px;">
+                        <div class="grid-item" style="grid-area: header;">Header</div>
+                        <div class="grid-item" style="grid-area: sidebar;">Sidebar</div>
+                        <div class="grid-item" style="grid-area: main;">Main</div>
+                        <div class="grid-item" style="grid-area: aside;">Aside</div>
+                        <div class="grid-item" style="grid-area: footer;">Footer</div>
+                    </div>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-blue-700 mb-4">5. Адаптивность и отзывчивый дизайн</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        CSS Grid хорошо сочетается с медиа-запросами для создания адаптивных макетов. 
+                        Используйте функции <code class="bg-gray-100 px-1 rounded">minmax()</code>, 
+                        <code class="bg-gray-100 px-1 rounded">repeat()</code> и 
+                        <code class="bg-gray-100 px-1 rounded">auto-fit</code> для создания гибких сеток.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Practice Section -->
+        <section class="practice-section rounded-2xl p-8 shadow-lg">
+            <div class="flex items-center mb-6">
+                <div class="w-12 h-12 bg-green-500 rounded-full flex items-center justify-center text-white text-xl font-bold mr-4">
+                    🛠️
+                </div>
+                <h2 class="text-3xl font-bold text-gray-800">Практическая работа</h2>
+            </div>
+            
+            <div class="space-y-6">
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-green-700 mb-4">Цель практической работы</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        Научиться создавать сложные макеты с использованием CSS Grid, освоить основные 
+                        приемы и методы верстки адаптивных сеток, применять Grid в реальных проектах.
+                    </p>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-green-700 mb-4">Задание 1: Базовая сетка с CSS Grid</h3>
+                    <p class="text-gray-700 mb-4">Создайте следующие сетки с использованием CSS Grid:</p>
+                    <ol class="list-decimal list-inside text-gray-700 space-y-2">
+                        <li><strong>Галерея изображений</strong> — 3 колонки на десктопе, 2 на планшете, 1 на мобильных</li>
+                        <li><strong>Новостная сетка</strong> — 1 большая карточка новости и 4 маленькие под ней</li>
+                        <li><strong>Продуктовый каталог</strong> — сетка с карточками товаров, адаптивная под разные экраны</li>
+                    </ol>
+                    
+                    <div class="mt-4 p-4 bg-gray-100 rounded-lg">
+                        <h4 class="font-semibold text-gray-800 mb-2">Пример базовой сетки:</h4>
+                        <div class="code-block p-4 text-white text-sm">
+                            <pre>/* Адаптивная сетка товаров */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  padding: 1rem;
+}
+
+/* Фиксированная сетка */
+.fixed-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 200px);
+  gap: 1rem;
+  height: 500px;
+}</pre>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-green-700 mb-4">Задание 2: Страница с Grid Layout</h3>
+                    <p class="text-gray-700 mb-4">Создайте страницу с несколькими сетками:</p>
+                    <ol class="list-decimal list-inside text-gray-700 space-y-2">
+                        <li><strong>Шапка сайта</strong> — логотип, навигация, элементы управления</li>
+                        <li><strong>Раздел с преимуществами</strong> — сетка из 4 карточек с иконками</li>
+                        <li><strong>Основной контент</strong> — статья с боковой колонкой</li>
+                        <li><strong>Подвал</strong> — сетка с контактной информацией и ссылками</li>
+                    </ol>
+                    
+                    <div class="mt-4 p-4 bg-gray-100 rounded-lg">
+                        <h4 class="font-semibold text-gray-800 mb-2">Пример многоуровневой структуры:</h4>
+                        <div class="code-block p-4 text-white text-sm">
+                            <pre>.page {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  min-height: 100vh;
+}
+
+.header {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  align-items: center;
+  padding: 1rem;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  gap: 2rem;
+  padding: 2rem;
+}</pre>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-green-700 mb-4">Задание 3: Комплексное задание - корпоративный сайт</h3>
+                    <p class="text-gray-700 leading-relaxed mb-4">
+                        Создайте полный корпоративный сайт "Технологии будущего" с использованием CSS Grid:
+                    </p>
+                    
+                    <h4 class="font-semibold text-gray-800 mb-3">Структура страницы:</h4>
+                    <ul class="list-disc list-inside text-gray-700 space-y-2 mb-4">
+                        <li><strong>Шапка (header)</strong> — логотип, основная навигация, языковой переключатель</li>
+                        <li><strong>Главный баннер (hero)</strong> — заголовок, подзаголовок, CTA кнопка</li>
+                        <li><strong>Преимущества (benefits)</strong> — 6 карточек преимуществ в сетке 3x2</li>
+                        <li><strong>Команда (team)</strong> — сетка сотрудников с возможностью расширения</li>
+                        <li><strong>Проекты (projects)</strong> — адаптивная галерея проектов</li>
+                        <li><strong>Отзывы (testimonials)</strong> — сетка отзывов клиентов</li>
+                        <li><strong>Форма контактов (contact)</strong> — форма и контактная информация</li>
+                        <li><strong>Подвал (footer)</strong> — многоуровневая структура с разными секциями</li>
+                    </ul>
+                    
+                    <h4 class="font-semibold text-gray-800 mb-3">Технические требования:</h4>
+                    <ul class="list-disc list-inside text-gray-700 space-y-2">
+                        <li>Используйте CSS Grid для всех основных макетов</li>
+                        <li>Создайте адаптивные сетки с использованием <code class="bg-gray-100 px-1 rounded">minmax()</code> и <code class="bg-gray-100 px-1 rounded">auto-fit</code></li>
+                        <li>Примените Grid Areas для сложных макетов (например, шапки или подвала)</li>
+                        <li>Обеспечьте адаптивность для мобильных устройств</li>
+                        <li>Используйте вложенные Grid для сложных компонентов</li>
+                        <li>Примените свойства <code class="bg-gray-100 px-1 rounded">grid-column</code> и <code class="bg-gray-100 px-1 rounded">grid-row</code> для объединения ячеек</li>
+                        <li>Создайте плавные переходы и анимации для элементов сетки</li>
+                        <li>Оптимизируйте производительность и кроссбраузерность</li>
+                    </ul>
+                    
+                    <div class="mt-4 p-4 bg-gray-100 rounded-lg">
+                        <h4 class="font-semibold text-gray-800 mb-2">Пример структуры страницы:</h4>
+                        <div class="code-block p-4 text-white text-sm">
+                            <pre>&lt;!-- Главная сетка страницы --&gt;
+&lt;div class="page"&gt;
+  &lt;header class="header"&gt;...&lt;/header&gt;
+  &lt;main class="main"&gt;
+    &lt;section class="hero"&gt;
+      &lt;!-- Grid баннера --&gt;
+    &lt;/section&gt;
+    &lt;section class="benefits"&gt;
+      &lt;!-- Grid преимуществ 3x2 --&gt;
+    &lt;/section&gt;
+    &lt;section class="team"&gt;
+      &lt;!-- Grid команды --&gt;
+    &lt;/section&gt;
+    &lt;section class="projects"&gt;
+      &lt;!-- Адаптивная галерея --&gt;
+    &lt;/section&gt;
+  &lt;/main&gt;
+  &lt;footer class="footer"&gt;...&lt;/footer&gt;
+&lt;/div&gt;</pre>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm border-l-4 border-green-500">
+                    <h3 class="text-xl font-semibold text-green-700 mb-4">Критерии оценки</h3>
+                    <ul class="list-disc list-inside text-gray-700 space-y-2">
+                        <li>Правильное использование CSS Grid (25%)</li>
+                        <li>Создание адаптивных сеток (20%)</li>
+                        <li>Использование Grid Areas (15%)</li>
+                        <li>Применение вложенных Grid (15%)</li>
+                        <li>Читаемость и структура кода (10%)</li>
+                        <li>Адаптивность и кроссбраузерность (5%)</li>
+                        <li>Развертывание на GitHub Pages (10%)</li>
+                    </ul>
+                </div>
+            </div>
+                <div id="keyword-instruction" class="mt-6 p-4 bg-gray-100 rounded-lg text-center">
+                    <p class="text-gray-700 mb-3">Хочешь получить подсказки? Введи секретное слово где угодно на странице</p>
+                    <div class="flex justify-center">
+                        <input type="text" id="secret-input-field" class="px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Введите секретное слово...">
+                    </div>
+                </div>
+                
+                <div id="solution-link-container" class="mt-6 p-4 bg-yellow-100 rounded-lg text-center hidden">
+                    <p class="text-gray-700">Нужна помощь с заданиями? <a href="../solutions/sol3.html" class="text-indigo-600 font-semibold hover:underline">Посмотреть подробные решения и объяснения</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-8 mt-12 bg-gray-800 text-white text-center">
+        <div class="max-w-6xl mx-auto px-4">
+            <p>Курс HTML и CSS, уровень 3 - Макетирование GRID</p>
+            <p class="mt-2 text-gray-400">© 2025 Все права защищены</p>
+            <p class="mt-2 text-gray-400">Автор: Поливанов Евгений Дмитриевич</p>
+        </div>
+    </footer>
+
+    <script>
+        // Secret keyword functionality
+        const solutionContainer = document.getElementById('solution-link-container');
+        const keywordInstruction = document.getElementById('keyword-instruction');
+        const secretInputField = document.getElementById('secret-input-field');
+        const secretKeyword = 'Я ЛОШАРА';
+        
+        secretInputField.addEventListener('input', function(e) {
+            const inputValue = e.target.value;
+            
+            // Check if the current input matches the secret keyword (case-insensitive)
+            if (inputValue.trim().toUpperCase() === secretKeyword.toUpperCase()) {
+                solutionContainer.classList.remove('hidden');
+                keywordInstruction.classList.add('hidden');
+                e.target.value = ''; // Clear the input after successful entry
+            }
+        });
+    </script>
+</body>
+</html>

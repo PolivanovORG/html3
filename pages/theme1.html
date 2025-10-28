@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тема 1: Методологии верстки - Лекция и Практика</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="../styles/common.css" rel="stylesheet">
+</head>
+<body class="font-sans bg-gray-50 text-gray-800">
+    <!-- Header -->
+    <header class="bg-white shadow-sm py-6">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex items-center justify-between">
+                <div>
+                    <h1 class="text-2xl font-bold text-gray-900">Методологии верстки</h1>
+                    <p class="text-gray-600">Тема 1: 6 академических часов</p>
+                </div>
+                <a href="../index.html" class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition-colors">
+                    ← Назад к курсу
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 py-12">
+        <!-- Lecture Section -->
+        <section class="lecture-section rounded-2xl p-8 mb-12 shadow-lg">
+            <div class="flex items-center mb-6">
+                <div class="w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center text-white text-xl font-bold mr-4">
+                    📘
+                </div>
+                <h2 class="text-3xl font-bold text-gray-800">Лекционная часть</h2>
+            </div>
+            
+            <div class="space-y-6">
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-blue-700 mb-4">1. Введение в методологии верстки</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        Методологии верстки представляют собой систематизированные подходы к организации HTML и CSS кода. 
+                        Они позволяют создавать структурированный, читаемый и поддерживаемый код, особенно важный в крупных проектах.
+                    </p>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-blue-700 mb-4">2. Методология Яндекс.БЭМ</h3>
+                    <p class="text-gray-700 leading-relaxed mb-4">
+                        БЭМ (Блок-Элемент-Модификатор) — это методология, разработанная Яндекс. Она позволяет разделить интерфейс 
+                        на независимые блоки, что упрощает разработку и повторное использование компонентов.
+                    </p>
+                    <div class="code-block p-4 text-white text-sm mb-4">
+                        <pre>/* Пример БЭМ структуры */
+.block {}
+.block__element {}
+.block--modifier {}
+.block__element--modifier {}
+
+/* Конкретный пример */
+.header {}
+.header__logo {}
+.header__nav {}
+.header__nav--primary {}
+.header__nav--secondary {}</pre>
+                    </div>
+                    <ul class="list-disc list-inside text-gray-700 space-y-2">
+                        <li><strong>Блок</strong> — логически и функционально независимый компонент интерфейса</li>
+                        <li><strong>Элемент</strong> — составная часть блока, не имеет самостоятельного смысла</li>
+                        <li><strong>Модификатор</strong> — сущность, определяющая внешний вид, состояние или поведение блока/элемента</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-blue-700 mb-4">3. Методология ООCSS (Object-Oriented CSS)</h3>
+                    <p class="text-gray-700 leading-relaxed mb-4">
+                        ООCSS — это подход к написанию CSS, основанный на принципах объектно-ориентированного программирования. 
+                        Основные принципы: разделение структуры и внешнего вида, разделение контейнера и содержимого.
+                    </p>
+                    <div class="code-block p-4 text-white text-sm mb-4">
+                        <pre>/* Пример ООCSS */
+.media { display: flex; align-items: flex-start; }
+.media-object { flex-shrink: 0; }
+.media-body { flex: 1; }
+.media-body object-fit: cover; }
+
+/* Использование */
+&lt;div class="media"&gt;
+  &lt;img class="media-object" src="..."&gt;
+  &lt;div class="media-body"&gt;...&lt;/div&gt;
+&lt;/div&gt;</pre>
+                    </div>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-blue-700 mb-4">4. Принципы оформления кода</h3>
+                    <ul class="list-disc list-inside text-gray-700 space-y-2">
+                        <li>Последовательное форматирование и отступы</li>
+                        <li>Логически понятные имена классов</li>
+                        <li>Комментирование сложных участков кода</li>
+                        <li>Разделение стилей по компонентам/модулям</li>
+                        <li>Документирование архитектуры CSS</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Practice Section -->
+        <section class="practice-section rounded-2xl p-8 shadow-lg">
+            <div class="flex items-center mb-6">
+                <div class="w-12 h-12 bg-green-500 rounded-full flex items-center justify-center text-white text-xl font-bold mr-4">
+                    🛠️
+                </div>
+                <h2 class="text-3xl font-bold text-gray-800">Практическая работа</h2>
+            </div>
+            
+            <div class="space-y-6">
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-green-700 mb-4">Цель практической работы</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        Научиться применять методологии верстки на практике, создать адаптивный веб-интерфейс с использованием 
+                        БЭМ и ООCSS методологий, обеспечить читаемость и поддерживаемость кода.
+                    </p>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-green-700 mb-4">Задание 1: Реализация БЭМ структуры</h3>
+                    <p class="text-gray-700 mb-4">Создайте HTML-структуру с использованием БЭМ методологии для следующих компонентов:</p>
+                    <ol class="list-decimal list-inside text-gray-700 space-y-2">
+                        <li><strong>Шапка сайта (header)</strong> с логотипом, навигацией и кнопкой входа</li>
+                        <li><strong>Карточка товара (card)</strong> с изображением, названием, ценой и кнопкой "Купить"</li>
+                        <li><strong>Форма подписки (form)</strong> с полем ввода email и кнопкой</li>
+                    </ol>
+                    
+                    <div class="mt-4 p-4 bg-gray-100 rounded-lg">
+                        <h4 class="font-semibold text-gray-800 mb-2">Пример структуры БЭМ:</h4>
+                        <div class="code-block p-4 text-white text-sm">
+                            <pre>&lt;header class="header"&gt;
+  &lt;div class="header__container"&gt;
+    &lt;div class="header__logo"&gt;...&lt;/div&gt;
+    &lt;nav class="header__nav header__nav--primary"&gt;...&lt;/nav&gt;
+    &lt;button class="header__login-btn header__login-btn--large"&gt;Войти&lt;/button&gt;
+  &lt;/div&gt;
+&lt;/header&gt;</pre>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-green-700 mb-4">Задание 2: ООCSS компоненты</h3>
+                    <p class="text-gray-700 mb-4">Реализуйте следующие компоненты с использованием ООCSS принципов:</p>
+                    <ol class="list-decimal list-inside text-gray-700 space-y-2">
+                        <li><strong>Медиа объект</strong> — для отображения аватаров с текстом</li>
+                        <li><strong>Гибкий контейнер</strong> — с возможностью выравнивания по разным осям</li>
+                        <li><strong>Кнопки разных размеров и стилей</strong> — которые можно переиспользовать</li>
+                    </ol>
+                    
+                    <div class="mt-4 p-4 bg-gray-100 rounded-lg">
+                        <h4 class="font-semibold text-gray-800 mb-2">ООCSS CSS пример:</h4>
+                        <div class="code-block p-4 text-white text-sm">
+                            <pre>/* Общие стили */
+.media { display: flex; align-items: flex-start; }
+.media-object { flex-shrink: 0; margin-right: 1rem; }
+.media-body { flex: 1; }
+
+/* Кнопки */
+.btn { display: inline-block; padding: 0.5rem 1rem; border: none; cursor: pointer; }
+.btn--primary { background: #007bff; color: white; }
+.btn--secondary { background: #6c757d; color: white; }
+.btn--large { padding: 0.75rem 1.5rem; font-size: 1.1rem; }</pre>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-green-700 mb-4">Задание 3: Комбинирование методологий</h3>
+                    <p class="text-gray-700 leading-relaxed mb-4">
+                        Создайте полноценную веб-страницу (лендинг продукта "Смарт-часы HealthTracker"), объединяя БЭМ для структуры 
+                        компонентов и ООCSS для повторяющихся стилей.
+                    </p>
+                    
+                    <h4 class="font-semibold text-gray-800 mb-3">Структура страницы:</h4>
+                    <ul class="list-disc list-inside text-gray-700 space-y-2 mb-4">
+                        <li><strong>Шапка (header)</strong> — логотип, навигация, кнопка входа</li>
+                        <li><strong>Герой-секция (hero)</strong> — заголовок, подзаголовок, основное изображение, кнопка заказа</li>
+                        <li><strong>Преимущества (features)</strong> — 3 карточки с иконками и описанием</li>
+                        <li><strong>Характеристики (specifications)</strong> — таблица с техническими данными</li>
+                        <li><strong>Отзывы (testimonials)</strong> — 3 карточки с аватарками, именами и комментариями</li>
+                        <li><strong>Форма заказа (order-form)</strong> — с полями ввода и кнопкой</li>
+                        <li><strong>Подвал (footer)</strong> — копирайт, ссылки на соцсети, контакты</li>
+                    </ul>
+                    
+                    <h4 class="font-semibold text-gray-800 mb-3">Требования к реализации:</h4>
+                    <ul class="list-disc list-inside text-gray-700 space-y-2">
+                        <li>Используйте БЭМ для структурирования каждого компонента (например, header__logo, card__title, form__input)</li>
+                        <li>Примените ООCSS принципы для создания универсальных классов (например, btn, media-object, container)</li>
+                        <li>Код должен быть читаемым и логично структурированным</li>
+                        <li>Обеспечьте возможность легкого внесения изменений</li>
+                        <li>Поддерживайте расширяемость новыми компонентами</li>
+                        <li>Создайте адаптивный дизайн для мобильных устройств</li>
+                    </ul>
+                    
+                    <div class="mt-4 p-4 bg-gray-100 rounded-lg">
+                        <h4 class="font-semibold text-gray-800 mb-2">Пример БЭМ структуры для карточки преимущества:</h4>
+                        <div class="code-block p-4 text-white text-sm">
+                            <pre>&lt;div class="feature"&gt;
+  &lt;div class="feature__icon"&gt; ... &lt;/div&gt;
+  &lt;h3 class="feature__title"&gt; ... &lt;/h3&gt;
+  &lt;p class="feature__description"&gt; ... &lt;/p&gt;
+&lt;/div&gt;</pre>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm border-l-4 border-green-500">
+                    <h3 class="text-xl font-semibold text-green-700 mb-4">Критерии оценки</h3>
+                    <ul class="list-disc list-inside text-gray-700 space-y-2">
+                        <li>Правильное применение БЭМ методологии (30%)</li>
+                        <li>Правильное применение ООCSS принципов (30%)</li>
+                        <li>Читаемость и структура кода (20%)</li>
+                        <li>Адаптивность и кроссбраузерность (10%)</li>
+                        <li>Развертывание на GitHub Pages (10%)</li>
+                    </ul>
+                </div>
+                
+                <div id="keyword-instruction" class="mt-6 p-4 bg-gray-100 rounded-lg text-center">
+                    <p class="text-gray-700 mb-3">Хочешь получить подсказки? Введи секретное слово где угодно на странице</p>
+                    <div class="flex justify-center">
+                        <input type="text" id="secret-input-field" class="px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Введите секретное слово...">
+                    </div>
+                </div>
+                
+                <div id="solution-link-container" class="mt-6 p-4 bg-yellow-100 rounded-lg text-center hidden">
+                    <p class="text-gray-700">Нужна помощь с заданиями? <a href="../solutions/sol1.html" class="text-indigo-600 font-semibold hover:underline">Посмотреть подробные решения и объяснения</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-8 mt-12 bg-gray-800 text-white text-center">
+        <div class="max-w-6xl mx-auto px-4">
+            <p>Курс HTML и CSS, уровень 3 - Методологии верстки</p>
+            <p class="mt-2 text-gray-400">© 2025 Все права защищены</p>
+            <p class="mt-2 text-gray-400">Автор: Поливанов Евгений Дмитриевич</p>
+        </div>
+    </footer>
+
+    <script>
+        // Secret keyword functionality
+        const solutionContainer = document.getElementById('solution-link-container');
+        const keywordInstruction = document.getElementById('keyword-instruction');
+        const secretInputField = document.getElementById('secret-input-field');
+        const secretKeyword = 'Я ЛОШАРА';
+        
+        secretInputField.addEventListener('input', function(e) {
+            const inputValue = e.target.value;
+            
+            // Check if the current input matches the secret keyword (case-insensitive)
+            if (inputValue.trim().toUpperCase() === secretKeyword.toUpperCase()) {
+                solutionContainer.classList.remove('hidden');
+                keywordInstruction.classList.add('hidden');
+                e.target.value = ''; // Clear the input after successful entry
+            }
+        });
+    </script>
+</body>
+</html>

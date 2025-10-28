@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тема 4: CSS-фреймворки - Лекция и Практика</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="../styles/common.css" rel="stylesheet">
+</head>
+<body class="font-sans bg-gray-50 text-gray-800">
+    <!-- Header -->
+    <header class="bg-white shadow-sm py-6">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex items-center justify-between">
+                <div>
+                    <h1 class="text-2xl font-bold text-gray-900">CSS-фреймворки</h1>
+                    <p class="text-gray-600">Тема 4: 6 академических часов</p>
+                </div>
+                <a href="../index.html" class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition-colors">
+                    ← Назад к курсу
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 py-12">
+        <!-- Lecture Section -->
+        <section class="lecture-section rounded-2xl p-8 mb-12 shadow-lg">
+            <div class="flex items-center mb-6">
+                <div class="w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center text-white text-xl font-bold mr-4">
+                    📘
+                </div>
+                <h2 class="text-3xl font-bold text-gray-800">Лекционная часть</h2>
+            </div>
+            
+            <div class="space-y-6">
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-blue-700 mb-4">1. Введение в CSS-фреймворки</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        CSS-фреймворки — это библиотеки предварительно написанных стилей, которые ускоряют 
+                        процесс разработки веб-сайтов. Они предоставляют готовые решения для типичных 
+                        задач веб-дизайна и позволяют быстро создавать адаптивные, кроссбраузерные интерфейсы.
+                    </p>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-blue-700 mb-4">2. Bootstrap</h3>
+                    <p class="text-gray-700 leading-relaxed mb-4">
+                        Bootstrap — самый популярный CSS-фреймворк, разработанный в Twitter. Позволяет 
+                        быстро создавать адаптивные веб-сайты с готовыми компонентами и сеткой.
+                    </p>
+                    <div class="code-block p-4 text-white text-sm mb-4">
+                        <pre>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;div class="container"&gt;
+    &lt;div class="row"&gt;
+      &lt;div class="col-md-6"&gt;
+        &lt;h1&gt;Заголовок&lt;/h1&gt;
+        &lt;p class="lead"&gt;Описание&lt;/p&gt;
+      &lt;/div&gt;
+      &lt;div class="col-md-6"&gt;
+        &lt;button class="btn btn-primary"&gt;Кнопка&lt;/button&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  
+  &lt;script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+                    </div>
+                    <ul class="list-disc list-inside text-gray-700 space-y-2">
+                        <li><strong>Адаптивная 12-колоночная сетка</strong> — гибкая система для создания макетов</li>
+                        <li><strong>Готовые компоненты</strong> — кнопки, формы, навигация, карточки</li>
+                        <li><strong>Утилиты</strong> — классы для позиционирования, отступов, цветов</li>
+                        <li><strong>JavaScript плагины</strong> — модальные окна, аккордеоны, табы</li>
+                        <li><strong>Темизация</strong> — возможность настройки под бренд</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-blue-700 mb-4">3. Foundation</h3>
+                    <p class="text-gray-700 leading-relaxed mb-4">
+                        Foundation — мощный, гибкий CSS-фреймворк от Zurb, ориентированный на 
+                        создание сложных, производительных веб-интерфейсов.
+                    </p>
+                    <div class="code-block p-4 text-white text-sm mb-4">
+                        <pre>&lt;!DOCTYPE html&gt;
+&lt;html class="no-js" lang="ru"&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;link href="https://cdn.jsdelivr.net/npm/foundation-sites@6.7.5/dist/css/foundation.min.css" rel="stylesheet"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;div class="grid-container"&gt;
+    &lt;div class="grid-x grid-padding-x"&gt;
+      &lt;div class="cell medium-6"&gt;
+        &lt;h1&gt;Заголовок&lt;/h1&gt;
+        &lt;p&gt;Описание&lt;/p&gt;
+      &lt;/div&gt;
+      &lt;div class="cell medium-6"&gt;
+        &lt;button class="button"&gt;Кнопка&lt;/button&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  
+  &lt;script src="https://cdn.jsdelivr.net/npm/foundation-sites@6.7.5/dist/js/foundation.min.js"&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+                    </div>
+                    <ul class="list-disc list-inside text-gray-700 space-y-2">
+                        <li><strong>Гибкая сетка</strong> — с различными опциями выравнивания и распределения</li>
+                        <li><strong>Компоненты для форм</strong> — продвинутые элементы ввода</li>
+                        <li><strong>Управление макетом</strong> — для сложных адаптивных решений</li>
+                        <li><strong>JavaScript компоненты</strong> — для интерактивных элементов</li>
+                        <li><strong>Темизация</strong> — через Sass переменные и миксины</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-blue-700 mb-4">4. Tailwind CSS</h3>
+                    <p class="text-gray-700 leading-relaxed mb-4">
+                        Tailwind CSS — это утилитарный CSS-фреймворк, который предоставляет 
+                        низкоуровневые утилиты для стилизации элементов непосредственно в HTML. 
+                        В отличие от других фреймворков, Tailwind не предоставляет предварительно 
+                        стилизованные компоненты, а дает вам полный контроль над визуальным стилем.
+                    </p>
+                    <div class="code-block p-4 text-white text-sm mb-4">
+                        <pre>&lt;!DOCTYPE html&gt;
+&lt;html lang="ru"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;div class="container mx-auto px-4 py-8"&gt;
+    &lt;div class="grid grid-cols-1 md:grid-cols-2 gap-6"&gt;
+      &lt;div class="bg-white rounded-lg shadow-md p-6"&gt;
+        &lt;h1 class="text-2xl font-bold text-gray-800 mb-2"&gt;Заголовок&lt;/h1&gt;
+        &lt;p class="text-gray-600 mb-4"&gt;Описание&lt;/p&gt;
+        &lt;button class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded"&gt;
+          Кнопка
+        &lt;/button&gt;
+      &lt;/div&gt;
+      &lt;div class="bg-white rounded-lg shadow-md p-6"&gt;
+        &lt;img src="..." class="w-full h-48 object-cover rounded-lg mb-4" alt="Image"&gt;
+        &lt;p class="text-gray-600"&gt;Описание изображения&lt;/p&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+                    </div>
+                    <ul class="list-disc list-inside text-gray-700 space-y-2">
+                        <li><strong>Утилитарный подход</strong> — стилизация через классы в HTML</li>
+                        <li><strong>Безопасные значения</strong> — заранее определенные значения для отступов, размеров</li>
+                        <li><strong>Адаптивность</strong> — встроенные префиксы для разных размеров экрана</li>
+                        <li><strong>Темизация</strong> — через конфигурационный файл</li>
+                        <li><strong>Плагины</strong> — расширение функциональности</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-blue-700 mb-4">5. Сравнение фреймворков</h3>
+                    <div class="overflow-x-auto">
+                        <table class="min-w-full bg-white rounded-lg">
+                            <thead>
+                                <tr class="bg-blue-100">
+                                    <th class="py-2 px-4 text-left">Критерий</th>
+                                    <th class="py-2 px-4 text-left">Bootstrap</th>
+                                    <th class="py-2 px-4 text-left">Foundation</th>
+                                    <th class="py-2 px-4 text-left">Tailwind</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="border-b">
+                                    <td class="py-2 px-4">Уровень сложности</td>
+                                    <td class="py-2 px-4">Средний</td>
+                                    <td class="py-2 px-4">Высокий</td>
+                                    <td class="py-2 px-4">Высокий (вначале)</td>
+                                </tr>
+                                <tr class="border-b">
+                                    <td class="py-2 px-4">Адаптивность</td>
+                                    <td class="py-2 px-4">Отличная</td>
+                                    <td class="py-2 px-4">Отличная</td>
+                                    <td class="py-2 px-4">Отличная</td>
+                                </tr>
+                                <tr class="border-b">
+                                    <td class="py-2 px-4">Компоненты</td>
+                                    <td class="py-2 px-4">Богатые</td>
+                                    <td class="py-2 px-4">Разнообразные</td>
+                                    <td class="py-2 px-4">Нет готовых</td>
+                                </tr>
+                                <tr class="border-b">
+                                    <td class="py-2 px-4">Производительность</td>
+                                    <td class="py-2 px-4">Хорошая</td>
+                                    <td class="py-2 px-4">Отличная</td>
+                                    <td class="py-2 px-4">Отличная</td>
+                                </tr>
+                                <tr class="border-b">
+                                    <td class="py-2 px-4">Кастомизация</td>
+                                    <td class="py-2 px-4">Высокая</td>
+                                    <td class="py-2 px-4">Очень высокая</td>
+                                    <td class="py-2 px-4">Полная</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-blue-700 mb-4">6. Выбор фреймворка</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        Выбор фреймворка зависит от требований проекта, опыта команды и специфики задач. 
+                        Bootstrap подходит для быстрого прототипирования и широкого охвата аудитории, 
+                        Foundation — для сложных, производительных решений с высокой степенью кастомизации,
+                        Tailwind — для максимального контроля над визуальным стилем и уникального дизайна.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Practice Section -->
+        <section class="practice-section rounded-2xl p-8 shadow-lg">
+            <div class="flex items-center mb-6">
+                <div class="w-12 h-12 bg-green-500 rounded-full flex items-center justify-center text-white text-xl font-bold mr-4">
+                    🛠️
+                </div>
+                <h2 class="text-3xl font-bold text-gray-800">Практическая работа</h2>
+            </div>
+            
+            <div class="space-y-6">
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-green-700 mb-4">Цель практической работы</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        Научиться использовать CSS-фреймворки для быстрой разработки интерфейсов, 
+                        освоить основные компоненты и возможности Bootstrap и Foundation, 
+                        создать адаптивные веб-страницы с использованием готовых решений.
+                    </p>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-green-700 mb-4">Задание 1: Работа с Bootstrap</h3>
+                    <p class="text-gray-700 mb-4">Создайте страницу с использованием Bootstrap 5, реализовав следующие элементы:</p>
+                    <ol class="list-decimal list-inside text-gray-700 space-y-2">
+                        <li><strong>Адаптивную сетку</strong> с разными раскладками для десктопа/планшета/мобильного</li>
+                        <li><strong>Навигационное меню</strong> с выпадающими списками</li>
+                        <li><strong>Карточки товаров</strong> с изображениями, текстом и кнопками</li>
+                        <li><strong>Форму регистрации</strong> с валидацией</li>
+                        <li><strong>Модальное окно</strong> с дополнительной информацией</li>
+                    </ol>
+                    
+                    <div class="mt-4 p-4 bg-gray-100 rounded-lg">
+                        <h4 class="font-semibold text-gray-800 mb-2">Пример Bootstrap структуры:</h4>
+                        <div class="code-block p-4 text-white text-sm">
+                            <pre>&lt;!-- Адаптивная сетка --&gt;
+&lt;div class="container"&gt;
+  &lt;div class="row"&gt;
+    &lt;div class="col-lg-8 col-md-6 col-sm-12"&gt;
+      &lt;!-- Основной контент --&gt;
+    &lt;/div&gt;
+    &lt;div class="col-lg-4 col-md-6 col-sm-12"&gt;
+      &lt;!-- Боковая панель --&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;!-- Карточка --&gt;
+&lt;div class="card" style="width: 18rem;"&gt;
+  &lt;img src="..." class="card-img-top" alt="..."&gt;
+  &lt;div class="card-body"&gt;
+    &lt;h5 class="card-title"&gt;Заголовок&lt;/h5&gt;
+    &lt;p class="card-text"&gt;Описание&lt;/p&gt;
+    &lt;a href="#" class="btn btn-primary"&gt;Подробнее&lt;/a&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</pre>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-green-700 mb-4">Задание 2: Работа с Foundation</h3>
+                    <p class="text-gray-700 mb-4">Создайте страницу с использованием Foundation 6, реализовав следующие элементы:</p>
+                    <ol class="list-decimal list-inside text-gray-700 space-y-2">
+                        <li><strong>Гибкую сетку</strong> с использованием grid-x и блоков</li>
+                        <li><strong>Слайдер</strong> с изображениями и текстом</li>
+                        <li><strong>Табы</strong> для переключения между различными секциями</li>
+                        <li><strong>Форму с валидацией</strong> и пользовательскими полями</li>
+                        <li><strong>Аккордеон</strong> для отображения информации</li>
+                    </ol>
+                    
+                    <div class="mt-4 p-4 bg-gray-100 rounded-lg">
+                        <h4 class="font-semibold text-gray-800 mb-2">Пример Foundation структуры:</h4>
+                        <div class="code-block p-4 text-white text-sm">
+                            <pre>&lt;!-- Адаптивная сетка --&gt;
+&lt;div class="grid-container"&gt;
+  &lt;div class="grid-x grid-padding-x"&gt;
+    &lt;div class="cell large-8 medium-6 small-12"&gt;
+      &lt;!-- Основной контент --&gt;
+    &lt;/div&gt;
+    &lt;div class="cell large-4 medium-6 small-12"&gt;
+      &lt;!-- Боковая панель --&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;!-- Карточка --&gt;
+&lt;div class="card"&gt;
+  &lt;div class="card-divider"&gt;
+    &lt;h4&gt;Заголовок&lt;/h4&gt;
+  &lt;/div&gt;
+  &lt;div class="card-section"&gt;
+    &lt;p&gt;Описание&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</pre>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-green-700 mb-4">Задание 3: Работа с Tailwind CSS</h3>
+                    <p class="text-gray-700 mb-4">Создайте страницу с использованием Tailwind CSS, реализовав следующие элементы:</p>
+                    <ol class="list-decimal list-inside text-gray-700 space-y-2">
+                        <li><strong>Адаптивную сетку</strong> с использованием утилит grid и flex</li>
+                        <li><strong>Навигационное меню</strong> с адаптивным мобильным меню</li>
+                        <li><strong>Карточки товаров</strong> с изображениями, текстом и кнопками</li>
+                        <li><strong>Форму регистрации</strong> с валидацией и стилями</li>
+                        <li><strong>Слайдер/карусель</strong> с автопрокруткой (реализованный на JS)</li>
+                    </ol>
+                    
+                    <div class="mt-4 p-4 bg-gray-100 rounded-lg">
+                        <h4 class="font-semibold text-gray-800 mb-2">Пример Tailwind структуры:</h4>
+                        <div class="code-block p-4 text-white text-sm">
+                            <pre>&lt;!-- Адаптивная сетка --&gt;
+&lt;div class="container mx-auto px-4"&gt;
+  &lt;div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"&gt;
+    &lt;div class="bg-white rounded-lg shadow-md p-6"&gt;
+      &lt;h3 class="text-xl font-semibold mb-2"&gt;Заголовок&lt;/h3&gt;
+      &lt;p class="text-gray-600"&gt;Описание&lt;/p&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;!-- Карточка --&gt;
+&lt;div class="max-w-sm bg-white rounded-xl shadow-md overflow-hidden"&gt;
+  &lt;img class="w-full h-48 object-cover" src="..." alt="Card image"&gt;
+  &lt;div class="p-6"&gt;
+    &lt;h3 class="text-xl font-semibold text-gray-800 mb-2"&gt;Заголовок&lt;/h3&gt;
+    &lt;p class="text-gray-600 mb-4"&gt;Описание&lt;/p&gt;
+    &lt;button class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded"&gt;
+      Подробнее
+    &lt;/button&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</pre>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-green-700 mb-4">Задание 4: Сравнительный проект</h3>
+                    <p class="text-gray-700 leading-relaxed mb-4">
+                        Создайте одинаковые страницы (шапка, секция услуг, форма контактов) с использованием 
+                        всех трех фреймворков (Bootstrap, Foundation, Tailwind) и сравните подходы:
+                    </p>
+                    
+                    <h4 class="font-semibold text-gray-800 mb-3">Структура для каждой реализации:</h4>
+                    <ul class="list-disc list-inside text-gray-700 space-y-2 mb-4">
+                        <li><strong>Шапка (header)</strong> — логотип, навигация, призыв к действию</li>
+                        <li><strong>Секция услуг (services)</strong> — сетка из 3 карточек с иконками</li>
+                        <li><strong>Форма контактов (contact form)</strong> — с полями и валидацией</li>
+                    </ul>
+                    
+                    <h4 class="font-semibold text-gray-800 mb-3">Технические требования:</h4>
+                    <ul class="list-disc list-inside text-gray-700 space-y-2">
+                        <li>Создайте три отдельные HTML-страницы, каждая с использованием одного фреймворка</li>
+                        <li>Содержание и структура должны быть одинаковыми на всех страницах</li>
+                        <li>Обеспечьте адаптивность для всех устройств</li>
+                        <li>Создайте кастомную тему для Tailwind через конфигурацию</li>
+                        <li>Оптимизируйте производительность и кроссбраузерность</li>
+                        <li>Сравните объем кода, сложность реализации и гибкость каждого подхода</li>
+                    </ul>
+                    
+                    <div class="mt-4 p-4 bg-gray-100 rounded-lg">
+                        <h4 class="font-semibold text-gray-800 mb-2">Пример структуры проекта:</h4>
+                        <div class="code-block p-4 text-white text-sm">
+                            <pre>frameworks-comparison/
+├── bootstrap.html
+├── foundation.html
+├── tailwind.html
+├── css/
+│   ├── bootstrap.min.css
+│   ├── foundation.min.css
+│   ├── tailwind.css
+│   └── custom.css
+├── js/
+│   ├── bootstrap.bundle.min.js
+│   ├── foundation.min.js
+│   └── custom.js
+├── assets/
+│   ├── images/
+│   └── icons/
+└── dist/
+    ├── bootstrap.html
+    ├── foundation.html
+    └── tailwind.html</pre>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm border-l-4 border-green-500">
+                    <h3 class="text-xl font-semibold text-green-700 mb-4">Критерии оценки</h3>
+                    <ul class="list-disc list-inside text-gray-700 space-y-2">
+                        <li>Правильное использование Bootstrap (15%)</li>
+                        <li>Правильное использование Foundation (15%)</li>
+                        <li>Правильное использование Tailwind CSS (20%)</li>
+                        <li>Адаптивность и кроссбраузерность (20%)</li>
+                        <li>Кастомизация темы (10%)</li>
+                        <li>Читаемость и структура кода (10%)</li>
+                        <li>Развертывание на GitHub Pages (10%)</li>
+                    </ul>
+                </div>
+                
+                <div id="keyword-instruction" class="mt-6 p-4 bg-gray-100 rounded-lg text-center">
+                    <p class="text-gray-700 mb-3">Хочешь получить подсказки? Введи секретное слово где угодно на странице</p>
+                    <div class="flex justify-center">
+                        <input type="text" id="secret-input-field" class="px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Введите секретное слово...">
+                    </div>
+                </div>
+                
+                <div id="solution-link-container" class="mt-6 p-4 bg-yellow-100 rounded-lg text-center hidden">
+                    <p class="text-gray-700">Нужна помощь с заданиями? <a href="../solutions/sol4.html" class="text-indigo-600 font-semibold hover:underline">Посмотреть подробные решения и объяснения</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-8 mt-12 bg-gray-800 text-white text-center">
+        <div class="max-w-6xl mx-auto px-4">
+            <p>Курс HTML и CSS, уровень 3 - CSS-фреймворки</p>
+            <p class="mt-2 text-gray-400">© 2025 Все права защищены</p>
+            <p class="mt-2 text-gray-400">Автор: Поливанов Евгений Дмитриевич</p>
+        </div>
+    </footer>
+
+    <script>
+        // Secret keyword functionality
+        const solutionContainer = document.getElementById('solution-link-container');
+        const keywordInstruction = document.getElementById('keyword-instruction');
+        const secretInputField = document.getElementById('secret-input-field');
+        const secretKeyword = 'Я ЛОШАРА';
+        
+        secretInputField.addEventListener('input', function(e) {
+            const inputValue = e.target.value;
+            
+            // Check if the current input matches the secret keyword (case-insensitive)
+            if (inputValue.trim().toUpperCase() === secretKeyword.toUpperCase()) {
+                solutionContainer.classList.remove('hidden');
+                keywordInstruction.classList.add('hidden');
+                e.target.value = ''; // Clear the input after successful entry
+            }
+        });
+    </script>
+</body>
+</html>

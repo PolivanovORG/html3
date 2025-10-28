@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Поливанов Евгений Дмитриевич - Веб-разработчик</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+        }
+        .card {
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.2);
+        }
+        .project-card {
+            border-left: 4px solid transparent;
+        }
+        .project-card:hover {
+            border-left-color: #3b82f6;
+        }
+        .skill-badge {
+            background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+            color: white;
+            padding: 0.25rem 0.75rem;
+            border-radius: 1rem;
+            font-size: 0.875rem;
+        }
+        .contact-card {
+            background: linear-gradient(135deg, #c7d2fe 0%, #a5b4fc 100%);
+        }
+        .experience-card {
+            background: linear-gradient(135deg, #dbeafe 0%, #93c5fd 100%);
+        }
+        .project-card {
+            background: linear-gradient(135deg, #ede9fe 0%, #c7d2fe 100%);
+        }
+        .floating-element {
+            animation: float 8s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <div class="max-w-6xl mx-auto px-4 py-12">
+        <!-- Header -->
+        <header class="text-center mb-16">
+            <div class="flex justify-center mb-6">
+                <div class="w-32 h-32 rounded-full bg-gradient-to-br from-blue-500 to-indigo-600 flex items-center justify-center text-white text-5xl font-bold floating-element">
+                    ЕП
+                </div>
+            </div>
+            <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Поливанов Евгений Дмитриевич</h1>
+            <p class="text-xl text-gray-700 mb-2">Fullstack веб-разработчик</p>
+            <p class="text-lg text-gray-600">Разработчик • Москва</p>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="bg-gradient-to-r from-blue-600 to-indigo-700 rounded-3xl p-8 md:p-12 text-white mb-16">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <div>
+                    <h2 class="text-3xl font-bold mb-4">Профессиональный Fullstack веб-разработчик</h2>
+                    <p class="text-blue-100 text-lg mb-6">
+                        С опытом разработки веб-приложений, API и адаптивных интерфейсов. 
+                        Победитель хакатонов, наставник студентов, автор множества проектов.
+                    </p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-white/20 px-4 py-2 rounded-full">Django</span>
+                        <span class="bg-white/20 px-4 py-2 rounded-full">Python</span>
+                        <span class="bg-white/20 px-4 py-2 rounded-full">HTMX</span>
+                        <span class="bg-white/20 px-4 py-2 rounded-full">Tailwind</span>
+                    </div>
+                </div>
+                <div class="flex justify-center">
+                    <div class="w-64 h-64 rounded-full bg-white/10 border-4 border-white/20 flex items-center justify-center floating-element">
+                        <span class="text-6xl">🌐</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-900">Навыки</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="skill-badge text-center py-3">Python</div>
+                <div class="skill-badge text-center py-3">Django</div>
+                <div class="skill-badge text-center py-3">Django REST</div>
+                <div class="skill-badge text-center py-3">HTMX</div>
+                <div class="skill-badge text-center py-3">PostgreSQL</div>
+                <div class="skill-badge text-center py-3">JavaScript</div>
+                <div class="skill-badge text-center py-3">Tailwind</div>
+                <div class="skill-badge text-center py-3">Git</div>
+                <div class="skill-badge text-center py-3">Linux</div>
+                <div class="skill-badge text-center py-3">SQL</div>
+                <div class="skill-badge text-center py-3">Nginx</div>
+                <div class="skill-badge text-center py-3">Docker</div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-900">Опыт работы</h2>
+            <div class="space-y-8">
+                <div class="experience-card card rounded-2xl p-6">
+                    <div class="flex justify-between items-start mb-3">
+                        <h3 class="text-xl font-bold">Преподаватель, ГАПОУ КП № 11</h3>
+                        <span class="text-gray-600">Сентябрь 2023 — настоящее время</span>
+                    </div>
+                    <p class="text-gray-700 mb-3">Проведение учебной и производственной практики, подготовка студентов к соревнованиям и хакатонам</p>
+                    <div class="bg-blue-100 inline-block px-3 py-1 rounded-full text-sm font-medium">Достижение: Подготовил победителя России в конкурсе "Профессионалы"</div>
+                </div>
+                
+                <div class="experience-card card rounded-2xl p-6">
+                    <div class="flex justify-between items-start mb-3">
+                        <h3 class="text-xl font-bold">Инженер-программист, ООО "ШЭРИКС"</h3>
+                        <span class="text-gray-600">Март 2022 — Август 2023</span>
+                    </div>
+                    <p class="text-gray-700 mb-3">Разработка веб-приложений, REST API, адаптивная верстка</p>
+                    <ul class="list-disc list-inside text-gray-700 space-y-1">
+                        <li>Исправление багов, адаптация сайтов под мобильные устройства</li>
+                        <li>Верстка одностраничных сайтов с использованием HTML, CSS, JavaScript</li>
+                        <li>Создание REST API с помощью Django Restframework</li>
+                        <li>Разворачивание проектов Django + PostgreSQL + Gunicorn</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-900">Проекты</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <a href="https://dvoretskii.ru" target="_blank" class="project-card card rounded-2xl p-6 block">
+                    <h3 class="text-xl font-bold mb-2 text-blue-800">dvoretskii.ru</h3>
+                    <p class="text-gray-700">Одностраничный сайт для стартапа в области электронной коммерции</p>
+                    <div class="mt-3 text-sm text-gray-600">HTML, CSS, JavaScript, Bootstrap</div>
+                </a>
+                
+                <a href="https://drive.sharix-app.org" target="_blank" class="project-card card rounded-2xl p-6 block">
+                    <h3 class="text-xl font-bold mb-2 text-blue-800">drive.sharix-app.org</h3>
+                    <p class="text-gray-700">Приложение для управления задачами</p>
+                    <div class="mt-3 text-sm text-gray-600">Django, PostgreSQL, JavaScript</div>
+                </a>
+                
+                <a href="https://bitschool1.ru" target="_blank" class="project-card card rounded-2xl p-6 block">
+                    <h3 class="text-xl font-bold mb-2 text-blue-800">Bitschool1.ru</h3>
+                    <p class="text-gray-700">Онлайн-школа</p>
+                    <div class="mt-3 text-sm text-gray-600">Поддержка и развитие</div>
+                </a>
+                
+                <a href="https://github.com/WorldOfPets" target="_blank" class="project-card card rounded-2xl p-6 block">
+                    <h3 class="text-xl font-bold mb-2 text-blue-800">GitHub Проекты</h3>
+                    <p class="text-gray-700">Множество веб-проектов на Django Python</p>
+                    <div class="mt-3 text-sm text-gray-600">Django, Python, PostgreSQL</div>
+                </a>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-900">Контакты</h2>
+            <div class="contact-card rounded-2xl p-8 text-center">
+                <div class="flex items-center justify-center">
+                    <span class="text-2xl mr-3">✉️</span>
+                    <span class="text-lg">polivanov004@gmail.com</span>
+                </div>
+                <p class="mt-6 text-gray-800">Не готов к переезду, готов к командировкам</p>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+         <section class="mb-16">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-900">Образование</h2>
+            <div class="experience-card card rounded-2xl p-6 mb-6">
+                <h3 class="text-xl font-bold mb-2">Московский государственный педагогический университет (МГПУ)</h3>
+                <p class="text-gray-700">Высшее образование, Преподаватель</p>
+            </div>
+            <div class="experience-card card rounded-2xl p-6">
+                <h3 class="text-xl font-bold mb-2">ГАПОУ Колледж предпринимательства №11</h3>
+                <p class="text-gray-700">Информационно-коммуникационные технологии, 2023</p>
+                <p class="text-gray-700 mt-2">Специалист по информационным системам</p>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="text-center text-gray-600">
+            <p class="mt-2 text-gray-400">© 2025 Все права защищены</p>
+            <p class="mt-2 text-gray-400">Автор: Поливанов Евгений Дмитриевич</p>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Решения и Подсказки - CSS Фреймворки</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .code-block {
+            background-color: #1e293b;
+            border-radius: 0.5rem;
+            font-family: 'Courier New', monospace;
+            overflow-x: auto;
+        }
+        .solution-section {
+            background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+            border-left: 4px solid #f59e0b;
+        }
+        .hint-box {
+            background: #dbeafe;
+            border-radius: 0.5rem;
+            padding: 1rem;
+            margin: 1rem 0;
+            border-left: 4px solid #3b82f6;
+        }
+        .framework-tab {
+            padding: 0.5rem 1rem;
+            font-weight: 500;
+            border-radius: 0.5rem 0.5rem 0 0;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        .framework-tab.active {
+            background-color: #2563eb;
+            color: white;
+        }
+        .framework-tab.inactive {
+            background-color: #e5e7eb;
+            color: #374151;
+        }
+        .framework-tab.inactive:hover {
+            background-color: #d1d5db;
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50 text-gray-800">
+    <!-- Header -->
+    <header class="bg-white shadow-sm py-6">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex items-center justify-between">
+                <div>
+                    <h1 class="text-2xl font-bold text-gray-900">Решения и Подсказки - CSS Фреймворки</h1>
+                    <p class="text-gray-600">Объяснение работы Bootstrap, Foundation и Tailwind CSS с примерами кода</p>
+                </div>
+                <a href="../pages/theme4.html" class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition-colors">
+                    ← Назад к заданиям
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 py-12">
+        <div class="text-center mb-10">
+            <h2 class="text-3xl font-bold text-gray-800 mb-4">Как работают CSS фреймворки</h2>
+            <p class="text-lg text-gray-600">Подробное объяснение Bootstrap, Foundation и Tailwind CSS с примерами кода</p>
+        </div>
+
+        <!-- Frameworks Comparison -->
+        <section class="solution-section rounded-2xl p-8 mb-12 shadow-lg">
+            <div class="flex items-center mb-6">
+                <div class="w-12 h-12 bg-amber-500 rounded-full flex items-center justify-center text-white text-xl font-bold mr-4">
+                    📚
+                </div>
+                <h2 class="text-2xl font-bold text-gray-800">Сравнение подходов фреймворков</h2>
+            </div>
+            
+            <div class="space-y-6">
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-amber-700 mb-4">Три разных подхода к CSS-фреймворкам:</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div class="bg-blue-50 p-4 rounded-lg">
+                            <h4 class="font-bold text-blue-800 mb-2">Bootstrap</h4>
+                            <p class="text-sm">Пре-созданные компоненты с готовыми стилями</p>
+                        </div>
+                        <div class="bg-purple-50 p-4 rounded-lg">
+                            <h4 class="font-bold text-purple-800 mb-2">Foundation</h4>
+                            <p class="text-sm">Гибкие компоненты с возможностью настройки</p>
+                        </div>
+                        <div class="bg-green-50 p-4 rounded-lg">
+                            <h4 class="font-bold text-green-800 mb-2">Tailwind</h4>
+                            <p class="text-sm">Утилитарные классы для построения интерфейсов</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Framework Tabs -->
+        <div class="mb-8">
+            <div class="flex border-b border-gray-200">
+                <div class="framework-tab active" onclick="showFramework('bootstrap', this)">Bootstrap</div>
+                <div class="framework-tab inactive" onclick="showFramework('foundation', this)">Foundation</div>
+                <div class="framework-tab inactive" onclick="showFramework('tailwind', this)">Tailwind CSS</div>
+            </div>
+        </div>
+
+        <!-- Bootstrap Section -->
+        <section id="bootstrap-content" class="framework-content">
+            <section class="solution-section rounded-2xl p-8 mb-12 shadow-lg">
+                <div class="flex items-center mb-6">
+                    <div class="w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center text-white text-xl font-bold mr-4">
+                        B
+                    </div>
+                    <h2 class="text-2xl font-bold text-gray-800">Bootstrap - Подробное руководство</h2>
+                </div>
+                
+                <div class="space-y-6">
+                    <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                        <h3 class="text-xl font-semibold text-blue-700 mb-4">1. Подключение Bootstrap</h3>
+                        <div class="code-block p-4 text-white text-sm mb-4">
+                            <pre>&lt;!DOCTYPE html&gt;
+&lt;html lang="ru"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;!-- Подключение Bootstrap CSS --&gt;
+  &lt;link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"&gt;
+  &lt;title&gt;Мой сайт на Bootstrap&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;!-- Контент страницы --&gt;
+  
+  &lt;!-- Подключение Bootstrap JS (опционально, для интерактивных компонентов) --&gt;
+  &lt;script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                        <h3 class="text-xl font-semibold text-blue-700 mb-4">2. Адаптивная сетка Bootstrap</h3>
+                        <p class="text-gray-700 mb-4">Bootstrap использует 12-колоночную адаптивную сетку. Классы:</p>
+                        <ul class="list-disc list-inside text-gray-700 space-y-2 mb-4">
+                            <li><code>col-</code> — для всех устройств</li>
+                            <li><code>col-sm-</code> — для планшетов (≥576px)</li>
+                            <li><code>col-md-</code> — для маленьких десктопов (≥768px)</li>
+                            <li><code>col-lg-</code> — для десктопов (≥992px)</li>
+                            <li><code>col-xl-</code> — для больших десктопов (≥1200px)</li>
+                            <li><code>col-xxl-</code> — для очень больших десктопов (≥1400px)</li>
+                        </ul>
+                        
+                        <div class="code-block p-4 text-white text-sm mb-4">
+                            <pre>&lt;!-- Пример сетка --&gt;
+&lt;div class="container"&gt;
+  &lt;div class="row"&gt;
+    &lt;div class="col-lg-8 col-md-6 col-sm-12"&gt;
+      &lt;!-- Большой блок на десктопах, средний на планшетах, полный на мобильных --&gt;
+      &lt;h2&gt;Основной контент&lt;/h2&gt;
+      &lt;p&gt;Описание контента...&lt;/p&gt;
+    &lt;/div&gt;
+    &lt;div class="col-lg-4 col-md-6 col-sm-12"&gt;
+      &lt;!-- Маленький блок на десктопах, средний на планшетах, полный на мобильных --&gt;
+      &lt;h3&gt;Боковая панель&lt;/h3&gt;
+      &lt;p&gt;Дополнительная информация...&lt;/p&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</pre>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                        <h3 class="text-xl font-semibold text-blue-700 mb-4">3. Компоненты Bootstrap</h3>
+                        
+                        <div class="code-block p-4 text-white text-sm mb-4">
+                            <pre>&lt;!-- Кнопки --&gt;
+&lt;button type="button" class="btn btn-primary"&gt;Основная кнопка&lt;/button&gt;
+&lt;button type="button" class="btn btn-secondary"&gt;Второстепенная&lt;/button&gt;
+&lt;button type="button" class="btn btn-success"&gt;Успех&lt;/button&gt;
+&lt;button type="button" class="btn btn-outline-primary"&gt;Обводка&lt;/button&gt;
+
+&lt;!-- Карточка --&gt;
+&lt;div class="card" style="width: 18rem;"&gt;
+  &lt;img src="image.jpg" class="card-img-top" alt="..."&gt;
+  &lt;div class="card-body"&gt;
+    &lt;h5 class="card-title"&gt;Заголовок карточки&lt;/h5&gt;
+    &lt;p class="card-text"&gt;Краткое описание карточки...&lt;/p&gt;
+    &lt;a href="#" class="btn btn-primary"&gt;Подробнее&lt;/a&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;!-- Навигация --&gt;
+&lt;nav class="navbar navbar-expand-lg navbar-light bg-light"&gt;
+  &lt;a class="navbar-brand" href="#"&gt;Логотип&lt;/a&gt;
+  &lt;button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"&gt;
+    &lt;span class="navbar-toggler-icon"&gt;&lt;/span&gt;
+  &lt;/button&gt;
+  &lt;div class="collapse navbar-collapse" id="navbarNav"&gt;
+    &lt;ul class="navbar-nav"&gt;
+      &lt;li class="nav-item"&gt;
+        &lt;a class="nav-link active" href="#"&gt;Главная&lt;/a&gt;
+      &lt;/li&gt;
+      &lt;li class="nav-item"&gt;
+        &lt;a class="nav-link" href="#"&gt;О нас&lt;/a&gt;
+      &lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/div&gt;
+&lt;/nav&gt;</pre>
+                        </div>
+                        
+                        <div class="hint-box">
+                            <h4 class="font-semibold text-blue-800">Ключевые особенности Bootstrap:</h4>
+                            <ul class="list-disc list-inside text-gray-700 space-y-1">
+                                <li>Готовые стилизованные компоненты (кнопки, формы, карточки)</li>
+                                <li>Адаптивная 12-колоночная сетка</li>
+                                <li>JavaScript-плагины для интерактивных элементов</li>
+                                <li>Согласованная цветовая палитра и типографика</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <!-- Foundation Section (Hidden by default) -->
+        <section id="foundation-content" class="framework-content hidden">
+            <section class="solution-section rounded-2xl p-8 mb-12 shadow-lg">
+                <div class="flex items-center mb-6">
+                    <div class="w-12 h-12 bg-purple-500 rounded-full flex items-center justify-center text-white text-xl font-bold mr-4">
+                        F
+                    </div>
+                    <h2 class="text-2xl font-bold text-gray-800">Foundation - Подробное руководство</h2>
+                </div>
+                
+                <div class="space-y-6">
+                    <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                        <h3 class="text-xl font-semibold text-purple-700 mb-4">1. Подключение Foundation</h3>
+                        <div class="code-block p-4 text-white text-sm mb-4">
+                            <pre>&lt;!DOCTYPE html&gt;
+&lt;html class="no-js" lang="ru"&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;!-- Подключение Foundation CSS --&gt;
+  &lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/foundation-sites@6.7.5/dist/css/foundation.min.css"&gt;
+  &lt;title&gt;Мой сайт на Foundation&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;!-- Контент страницы --&gt;
+  
+  &lt;!-- Подключение Foundation JS --&gt;
+  &lt;script src="https://cdn.jsdelivr.net/npm/foundation-sites@6.7.5/dist/js/foundation.min.js"&gt;&lt;/script&gt;
+  &lt;script&gt;
+    $(document).foundation(); // Инициализация Foundation
+  &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                        <h3 class="text-xl font-semibold text-purple-700 mb-4">2. Адаптивная сетка Foundation</h3>
+                        <p class="text-gray-700 mb-4">Foundation использует гибкую сетку на основе flexbox. Классы:</p>
+                        <ul class="list-disc list-inside text-gray-700 space-y-2 mb-4">
+                            <li><code>small-</code> — для мобильных устройств</li>
+                            <li><code>medium-</code> — для планшетов</li>
+                            <li><code>large-</code> — для десктопов</li>
+                        </ul>
+                        
+                        <div class="code-block p-4 text-white text-sm mb-4">
+                            <pre>&lt;!-- Пример сетки Foundation --&gt;
+&lt;div class="grid-container"&gt;
+  &lt;div class="grid-x grid-padding-x"&gt;
+    &lt;div class="cell small-12 medium-8 large-9"&gt;
+      &lt;h2&gt;Основной контент&lt;/h2&gt;
+      &lt;p&gt;Описание контента...&lt;/p&gt;
+    &lt;/div&gt;
+    &lt;div class="cell small-12 medium-4 large-3"&gt;
+      &lt;h3&gt;Боковая панель&lt;/h3&gt;
+      &lt;p&gt;Дополнительная информация...&lt;/p&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;!-- Использование блоков --&gt;
+&lt;div class="grid-container"&gt;
+  &lt;div class="grid-x grid-padding-x"&gt;
+    &lt;div class="cell small-12"&gt;
+      &lt;div class="callout"&gt;
+        &lt;h3&gt;Важное сообщение&lt;/h3&gt;
+        &lt;p&gt;Это выделенный блок информации&lt;/p&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</pre>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                        <h3 class="text-xl font-semibold text-purple-700 mb-4">3. Компоненты Foundation</h3>
+                        
+                        <div class="code-block p-4 text-white text-sm mb-4">
+                            <pre>&lt;!-- Кнопки --&gt;
+&lt;button class="button"&gt;Стандартная кнопка&lt;/button&gt;
+&lt;button class="button secondary"&gt;Второстепенная&lt;/button&gt;
+&lt;button class="button success"&gt;Успех&lt;/button&gt;
+&lt;button class="button hollow"&gt;Прозрачная&lt;/button&gt;
+
+&lt;!-- Карточка --&gt;
+&lt;div class="card"&gt;
+  &lt;div class="card-divider"&gt;
+    &lt;h4&gt;Заголовок карточки&lt;/h4&gt;
+  &lt;/div&gt;
+  &lt;div class="card-section"&gt;
+    &lt;p&gt;Содержимое карточки...&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;!-- Навигация --&gt;
+&lt;div class="title-bar" data-responsive-toggle="mobile-menu" data-hide-for="medium"&gt;
+  &lt;button class="menu-icon" type="button" data-toggle&gt;&lt;/button&gt;
+  &lt;div class="title-bar-title"&gt;Меню&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class="top-bar" id="mobile-menu"&gt;
+  &lt;div class="top-bar-left"&gt;
+    &lt;ul class="menu"&gt;
+      &lt;li class="menu-text"&gt;Логотип&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/div&gt;
+  &lt;div class="top-bar-right"&gt;
+    &lt;ul class="menu"&gt;
+      &lt;li&gt;&lt;a href="#"&gt;Главная&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="#"&gt;О нас&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</pre>
+                        </div>
+                        
+                        <div class="hint-box">
+                            <h4 class="font-semibold text-blue-800">Ключевые особенности Foundation:</h4>
+                            <ul class="list-disc list-inside text-gray-700 space-y-1">
+                                <li>Очень гибкая и мощная сетка</li>
+                                <li>Меньше предустановленных стилей чем у Bootstrap</li>
+                                <li>Более сложная, но гибкая система компонентов</li>
+                                <li>Лучшая производительность за счет меньшего количества стилей</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <!-- Tailwind Section (Hidden by default) -->
+        <section id="tailwind-content" class="framework-content hidden">
+            <section class="solution-section rounded-2xl p-8 mb-12 shadow-lg">
+                <div class="flex items-center mb-6">
+                    <div class="w-12 h-12 bg-green-500 rounded-full flex items-center justify-center text-white text-xl font-bold mr-4">
+                        T
+                    </div>
+                    <h2 class="text-2xl font-bold text-gray-800">Tailwind CSS - Подробное руководство</h2>
+                </div>
+                
+                <div class="space-y-6">
+                    <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                        <h3 class="text-xl font-semibold text-green-700 mb-4">1. Подключение Tailwind CSS</h3>
+                        <div class="code-block p-4 text-white text-sm mb-4">
+                            <pre>&lt;!DOCTYPE html&gt;
+&lt;html lang="ru"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;title&gt;Мой сайт на Tailwind&lt;/title&gt;
+  &lt;!-- Подключение Tailwind через CDN --&gt;
+  &lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;
+  
+  &lt;!-- Или настройка через PostCSS (рекомендуется для продакшена) --&gt;
+  &lt;!-- Создайте tailwind.config.js и postcss.config.js --&gt;
+&lt;/head&gt;
+&lt;body class="bg-gray-100 text-gray-800"&gt;
+  &lt;!-- Контент страницы с Tailwind классами --&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                        <h3 class="text-xl font-semibold text-green-700 mb-4">2. Утилитарный подход Tailwind</h3>
+                        <p class="text-gray-700 mb-4">Tailwind использует утилитарные классы для стилизации. Вместо предварительно созданных компонентов, вы строите интерфейсы из маленьких утилитарных классов:</p>
+                        
+                        <div class="code-block p-4 text-white text-sm mb-4">
+                            <pre>&lt;!-- Пример утилитарного подхода --&gt;
+&lt;div class="max-w-4xl mx-auto px-4 py-8"&gt;
+  &lt;div class="bg-white rounded-xl shadow-lg p-6 mb-6"&gt;
+    &lt;h1 class="text-3xl font-bold text-gray-900 mb-2"&gt;Заголовок&lt;/h1&gt;
+    &lt;p class="text-gray-600 mb-4"&gt;Описание с использованием утилит для цвета и размера шрифта&lt;/p&gt;
+    &lt;button class="bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-4 rounded-lg transition duration-300"&gt;
+      Нажми меня
+    &lt;/button&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;!-- Адаптивная сетка с Tailwind --&gt;
+&lt;div class="container mx-auto px-4"&gt;
+  &lt;div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"&gt;
+    &lt;div class="bg-white p-6 rounded-lg shadow"&gt;
+      &lt;h3 class="text-xl font-semibold mb-2"&gt;Колонка 1&lt;/h3&gt;
+      &lt;p class="text-gray-600"&gt;Содержимое первой колонки&lt;/p&gt;
+    &lt;/div&gt;
+    &lt;div class="bg-white p-6 rounded-lg shadow"&gt;
+      &lt;h3 class="text-xl font-semibold mb-2"&gt;Колонка 2&lt;/h3&gt;
+      &lt;p class="text-gray-600"&gt;Содержимое второй колонки&lt;/p&gt;
+    &lt;/div&gt;
+    &lt;div class="bg-white p-6 rounded-lg shadow"&gt;
+      &lt;h3 class="text-xl font-semibold mb-2"&gt;Колонка 3&lt;/h3&gt;
+      &lt;p class="text-gray-600"&gt;Содержимое третьей колонки&lt;/p&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</pre>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                        <h3 class="text-xl font-semibold text-green-700 mb-4">3. Адаптивность в Tailwind</h3>
+                        <p class="text-gray-700 mb-4">Tailwind использует префиксы для разных размеров экранов:</p>
+                        <ul class="list-disc list-inside text-gray-700 space-y-2 mb-4">
+                            <li><code>sm:</code> — ≥640px</li>
+                            <li><code>md:</code> — ≥768px</li>
+                            <li><code>lg:</code> — ≥1024px</li>
+                            <li><code>xl:</code> — ≥1280px</li>
+                            <li><code>2xl:</code> — ≥1536px</li>
+                        </ul>
+                        
+                        <div class="code-block p-4 text-white text-sm mb-4">
+                            <pre>&lt;!-- Адаптивные классы --&gt;
+&lt;div class="text-center sm:text-left md:text-right"&gt;
+  &lt;!-- Текст центрирован на мобильных, слева на планшетах, справа на десктопах --&gt;
+  Адаптивный текст
+&lt;/div&gt;
+
+&lt;div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4"&gt;
+  &lt;!-- Сетка меняется в зависимости от размера экрана --&gt;
+  &lt;div class="p-4"&gt;Элемент 1&lt;/div&gt;
+  &lt;div class="p-4"&gt;Элемент 2&lt;/div&gt;
+  &lt;div class="p-4"&gt;Элемент 3&lt;/div&gt;
+  &lt;div class="p-4"&gt;Элемент 4&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class="p-4 md:p-8 lg:p-12"&gt;
+  &lt;!-- Отступы увеличиваются на более крупных экранах --&gt;
+  Контент с адаптивными отступами
+&lt;/div&gt;</pre>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                        <h3 class="text-xl font-semibold text-green-700 mb-4">4. Примеры компонентов в Tailwind</h3>
+                        
+                        <div class="code-block p-4 text-white text-sm mb-4">
+                            <pre>&lt;!-- Кнопка --&gt;
+&lt;button class="bg-blue-500 hover:bg-blue-600 text-white font-semibold py-2 px-4 rounded-lg transition-colors duration-300"&gt;
+  Кнопка
+&lt;/button&gt;
+
+&lt;!-- Карточка --&gt;
+&lt;div class="max-w-sm bg-white rounded-xl shadow-md overflow-hidden"&gt;
+  &lt;img class="w-full h-48 object-cover" src="image.jpg" alt="Card image"&gt;
+  &lt;div class="p-6"&gt;
+    &lt;h3 class="text-xl font-semibold text-gray-800 mb-2"&gt;Заголовок карточки&lt;/h3&gt;
+    &lt;p class="text-gray-600 mb-4"&gt;Описание карточки...&lt;/p&gt;
+    &lt;button class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded"&gt;
+      Подробнее
+    &lt;/button&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;!-- Форма --&gt;
+&lt;form class="bg-white shadow-md rounded px-8 pt-6 pb-8 mb-4"&gt;
+  &lt;div class="mb-4"&gt;
+    &lt;label class="block text-gray-700 text-sm font-bold mb-2" for="username"&gt;
+      Имя пользователя
+    &lt;/label&gt;
+    &lt;input class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" 
+           id="username" type="text" placeholder="Введите имя"&gt;
+  &lt;/div&gt;
+  &lt;div class="mb-6"&gt;
+    &lt;label class="block text-gray-700 text-sm font-bold mb-2" for="password"&gt;
+      Пароль
+    &lt;/label&gt;
+    &lt;input class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 mb-3 leading-tight focus:outline-none focus:shadow-outline" 
+           id="password" type="password" placeholder="****************"&gt;
+  &lt;/div&gt;
+  &lt;div class="flex items-center justify-between"&gt;
+    &lt;button class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline" type="button"&gt;
+      Войти
+    &lt;/button&gt;
+  &lt;/div&gt;
+&lt;/form&gt;</pre>
+                        </div>
+                        
+                        <div class="hint-box">
+                            <h4 class="font-semibold text-blue-800">Ключевые особенности Tailwind CSS:</h4>
+                            <ul class="list-disc list-inside text-gray-700 space-y-1">
+                                <li>Утилитарный подход — стилизация с помощью классов в HTML</li>
+                                <li>Полная настраиваемость через конфигурационный файл</li>
+                                <li>Встроенные адаптивные префиксы для разных размеров экрана</li>
+                                <li>Не предоставляет предварительно созданных компонентов</li>
+                                <li>Требует больше HTML кода, но дает полный контроль над дизайном</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <!-- Common Patterns Section -->
+        <section class="solution-section rounded-2xl p-8 shadow-lg">
+            <div class="flex items-center mb-6">
+                <div class="w-12 h-12 bg-amber-500 rounded-full flex items-center justify-center text-white text-xl font-bold mr-4">
+                    ⚡
+                </div>
+                <h2 class="text-2xl font-bold text-gray-800">Общие паттерны и лучшие практики</h2>
+            </div>
+            
+            <div class="space-y-6">
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-amber-700 mb-4">Сравнение реализации одной задачи в разных фреймворках:</h3>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div class="bg-blue-50 p-4 rounded-lg">
+                            <h4 class="font-bold text-blue-800 mb-2">Bootstrap</h4>
+                            <div class="code-block p-2 text-white text-xs">
+                                <pre>&lt;div class="card" style="width: 18rem;"&gt;
+  &lt;img src="..." class="card-img-top"&gt;
+  &lt;div class="card-body"&gt;
+    &lt;h5 class="card-title"&gt;Заголовок&lt;/h5&gt;
+    &lt;p class="card-text"&gt;Описание&lt;/p&gt;
+    &lt;a href="#" class="btn btn-primary"&gt;
+      Кнопка
+    &lt;/a&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</pre>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-purple-50 p-4 rounded-lg">
+                            <h4 class="font-bold text-purple-800 mb-2">Foundation</h4>
+                            <div class="code-block p-2 text-white text-xs">
+                                <pre>&lt;div class="card"&gt;
+  &lt;div class="card-divider"&gt;
+    &lt;h4&gt;Заголовок&lt;/h4&gt;
+  &lt;/div&gt;
+  &lt;div class="card-section"&gt;
+    &lt;p&gt;Описание&lt;/p&gt;
+    &lt;button class="button"&gt;
+      Кнопка
+    &lt;/button&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</pre>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-green-50 p-4 rounded-lg">
+                            <h4 class="font-bold text-green-800 mb-2">Tailwind</h4>
+                            <div class="code-block p-2 text-white text-xs">
+                                <pre>&lt;div class="max-w-sm bg-white 
+     rounded-xl overflow-hidden shadow-lg"&gt;
+  &lt;img class="w-full" src="..." alt="Card"&gt;
+  &lt;div class="px-6 py-4"&gt;
+    &lt;div class="font-bold text-xl"&gt;
+      Заголовок
+    &lt;/div&gt;
+    &lt;p class="text-gray-700 text-base"&gt;
+      Описание
+    &lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div class="px-6 pt-4 pb-2"&gt;
+    &lt;button class="bg-blue-500 text-white 
+      px-4 py-2 rounded"&gt;
+      Кнопка
+    &lt;/button&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</pre>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-6 p-4 bg-yellow-100 rounded-lg">
+                        <h4 class="font-semibold text-yellow-800">Выводы:</h4>
+                        <ul class="list-disc list-inside text-yellow-700 space-y-1">
+                            <li><strong>Bootstrap:</strong> Краткий код, готовые компоненты, минимальная кастомизация</li>
+                            <li><strong>Foundation:</strong> Средний уровень детализации, гибкие настройки</li>
+                            <li><strong>Tailwind:</strong> Много классов в HTML, максимальная гибкость и контроль</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-8 mt-12 bg-gray-800 text-white text-center">
+        <div class="max-w-6xl mx-auto px-4">
+            <p>Курс HTML и CSS, уровень 3 - Решения по CSS фреймворкам</p>
+            <p class="mt-2 text-gray-400">© 2025 Все права защищены</p>
+            <p class="mt-2 text-gray-400">Автор: Поливанов Евгений Дмитриевич</p>
+        </div>
+    </footer>
+
+    <script>
+        function showFramework(framework, clickedTab) {
+            // Hide all content sections
+            document.getElementById('bootstrap-content').classList.add('hidden');
+            document.getElementById('foundation-content').classList.add('hidden');
+            document.getElementById('tailwind-content').classList.add('hidden');
+            
+            // Show selected content
+            document.getElementById(framework + '-content').classList.remove('hidden');
+            
+            // Update active tab
+            document.querySelectorAll('.framework-tab').forEach(tab => {
+                tab.classList.remove('active');
+                tab.classList.add('inactive');
+            });
+            
+            // Make the clicked tab active
+            clickedTab.classList.remove('inactive');
+            clickedTab.classList.add('active');
+        }
+        
+        // Set Bootstrap as default active
+        document.addEventListener('DOMContentLoaded', function() {
+            const firstTab = document.querySelector('.framework-tab');
+            if (firstTab) {
+                firstTab.classList.remove('inactive');
+                firstTab.classList.add('active');
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Решения и Подсказки - Задания по Методологиям Верстки</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .code-block {
+            background-color: #1e293b;
+            border-radius: 0.5rem;
+            font-family: 'Courier New', monospace;
+            overflow-x: auto;
+        }
+        .solution-section {
+            background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+            border-left: 4px solid #f59e0b;
+        }
+        .hint-box {
+            background: #dbeafe;
+            border-radius: 0.5rem;
+            padding: 1rem;
+            margin: 1rem 0;
+            border-left: 4px solid #3b82f6;
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50 text-gray-800">
+    <!-- Header -->
+    <header class="bg-white shadow-sm py-6">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex items-center justify-between">
+                <div>
+                    <h1 class="text-2xl font-bold text-gray-900">Решения и Подсказки - Задания по Методологиям Верстки</h1>
+                    <p class="text-gray-600">Подробные решения для практических заданий темы 1</p>
+                </div>
+                <a href="../pages/theme1.html" class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition-colors">
+                    ← Назад к заданиям
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 py-12">
+        <div class="text-center mb-10">
+            <h2 class="text-3xl font-bold text-gray-800 mb-4">Подробные решения заданий по методологиям верстки</h2>
+            <p class="text-lg text-gray-600">Здесь вы найдете готовые решения и пояснения ко всем трем заданиям</p>
+        </div>
+
+        <!-- Solution 1 -->
+        <section class="solution-section rounded-2xl p-8 mb-12 shadow-lg">
+            <div class="flex items-center mb-6">
+                <div class="w-12 h-12 bg-amber-500 rounded-full flex items-center justify-center text-white text-xl font-bold mr-4">
+                    1
+                </div>
+                <h2 class="text-2xl font-bold text-gray-800">Решение Задания 1: Реализация БЭМ структуры</h2>
+            </div>
+            
+            <div class="space-y-6">
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-amber-700 mb-4">БЭМ структура шапки сайта:</h3>
+                    <div class="code-block p-4 text-white text-sm mb-4">
+                        <pre>&lt;!-- Блок header --&gt;
+&lt;header class="header"&gt;
+  &lt;div class="header__container container"&gt;
+    &lt;div class="header__logo"&gt;
+      &lt;img src="logo.png" alt="Логотип"&gt;
+    &lt;/div&gt;
+    &lt;nav class="header__nav"&gt;
+      &lt;ul class="header__nav-list"&gt;
+        &lt;li class="header__nav-item"&gt;&lt;a href="#" class="header__nav-link"&gt;Главная&lt;/a&gt;&lt;/li&gt;
+        &lt;li class="header__nav-item"&gt;&lt;a href="#" class="header__nav-link"&gt;О нас&lt;/a&gt;&lt;/li&gt;
+        &lt;li class="header__nav-item"&gt;&lt;a href="#" class="header__nav-link"&gt;Контакты&lt;/a&gt;&lt;/li&gt;
+      &lt;/ul&gt;
+    &lt;/nav&gt;
+    &lt;button class="header__login-btn header__login-btn--large"&gt;
+      Войти
+    &lt;/button&gt;
+  &lt;/div&gt;
+&lt;/header&gt;</pre>
+                    </div>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-amber-700 mb-4">БЭМ структура карточки товара:</h3>
+                    <div class="code-block p-4 text-white text-sm mb-4">
+                        <pre>&lt;!-- Блок card --&gt;
+&lt;article class="card"&gt;
+  &lt;div class="card__image"&gt;
+    &lt;img src="product.jpg" alt="Описание товара" class="card__img"&gt;
+  &lt;/div&gt;
+  &lt;div class="card__content"&gt;
+    &lt;h3 class="card__title"&gt;Название товара&lt;/h3&gt;
+    &lt;p class="card__description"&gt;Краткое описание товара&lt;/p&gt;
+    &lt;div class="card__price"&gt;1000 руб.&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;button class="card__buy-btn card__buy-btn--primary"&gt;
+    Купить
+  &lt;/button&gt;
+&lt;/article&gt;</pre>
+                    </div>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-amber-700 mb-4">БЭМ структура формы подписки:</h3>
+                    <div class="code-block p-4 text-white text-sm mb-4">
+                        <pre>&lt;!-- Блок subscription-form --&gt;
+&lt;form class="subscription-form"&gt;
+  &lt;div class="subscription-form__group"&gt;
+    &lt;label for="email" class="subscription-form__label"&gt;Email:&lt;/label&gt;
+    &lt;input type="email" id="email" name="email" class="subscription-form__input" required&gt;
+  &lt;/div&gt;
+  &lt;button type="submit" class="subscription-form__submit-btn"&gt;
+    Подписаться
+  &lt;/button&gt;
+&lt;/form&gt;</pre>
+                    </div>
+                    <div class="hint-box">
+                        <h4 class="font-semibold text-blue-800">Пояснения:</h4>
+                        <ul class="list-disc list-inside text-gray-700 space-y-1">
+                            <li><strong>Блок</strong> - логически независимый элемент интерфейса (header, card, form)</li>
+                            <li><strong>Элемент</strong> - часть блока, не имеет смысла вне контекста блока (__logo, __nav-list, __buy-btn)</li>
+                            <li><strong>Модификатор</strong> - изменяет внешний вид или поведение (__buy-btn--primary, __login-btn--large)</li>
+                            <li>Имена классов записываются в формате lowercase с дефисами</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Solution 2 -->
+        <section class="solution-section rounded-2xl p-8 mb-12 shadow-lg">
+            <div class="flex items-center mb-6">
+                <div class="w-12 h-12 bg-amber-500 rounded-full flex items-center justify-center text-white text-xl font-bold mr-4">
+                    2
+                </div>
+                <h2 class="text-2xl font-bold text-gray-800">Решение Задания 2: ООCSS компоненты</h2>
+            </div>
+            
+            <div class="space-y-6">
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-amber-700 mb-4">ООCSS компонент медиа-объекта:</h3>
+                    <div class="code-block p-4 text-white text-sm mb-4">
+                        <pre>&lt;!-- Общие стили для медиа-объекта --&gt;
+.media { display: flex; align-items: flex-start; }
+.media-object { flex-shrink: 0; margin-right: 1rem; }
+.media-body { flex: 1; }
+
+&lt;!-- Использование --&gt;
+&lt;div class="media"&gt;
+  &lt;img class="media-object" src="avatar.jpg" alt="Аватар"&gt;
+  &lt;div class="media-body"&gt;
+    &lt;h3&gt;Имя пользователя&lt;/h3&gt;
+    &lt;p&gt;Комментарий пользователя...&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</pre>
+                    </div>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-amber-700 mb-4">ООCSS компонент гибкого контейнера:</h3>
+                    <div class="code-block p-4 text-white text-sm mb-4">
+                        <pre>&lt;!-- Общие стили для флекс-контейнеров --&gt;
+.flex-container { display: flex; }
+.flex-center { justify-content: center; align-items: center; }
+.flex-space-between { justify-content: space-between; }
+.flex-column { flex-direction: column; }
+.flex-wrap { flex-wrap: wrap; }
+
+&lt;!-- Использование --&gt;
+&lt;div class="flex-container flex-center"&gt;
+  &lt;div&gt;Центрированный контент&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class="flex-container flex-space-between"&gt;
+  &lt;div&gt;Левый элемент&lt;/div&gt;
+  &lt;div&gt;Правый элемент&lt;/div&gt;
+&lt;/div&gt;</pre>
+                    </div>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-amber-700 mb-4">ООCSS компонент кнопок:</h3>
+                    <div class="code-block p-4 text-white text-sm mb-4">
+                        <pre>&lt;!-- Общие стили для кнопок --&gt;
+.btn { 
+  display: inline-block; 
+  padding: 0.5rem 1rem; 
+  border: none; 
+  cursor: pointer; 
+  text-decoration: none;
+  border-radius: 0.25rem;
+  font-size: 1rem;
+  text-align: center;
+  transition: background-color 0.3s;
+}
+.btn--primary { background: #007bff; color: white; }
+.btn--secondary { background: #6c757d; color: white; }
+.btn--success { background: #28a745; color: white; }
+.btn--large { padding: 0.75rem 1.5rem; font-size: 1.1rem; }
+.btn--small { padding: 0.25rem 0.5rem; font-size: 0.875rem; }
+
+&lt;!-- Использование --&gt;
+&lt;button class="btn btn--primary"&gt;Первичная кнопка&lt;/button&gt;
+&lt;button class="btn btn--secondary btn--large"&gt;Большая вторичная кнопка&lt;/button&gt;</pre>
+                    </div>
+                    <div class="hint-box">
+                        <h4 class="font-semibold text-blue-800">Пояснения:</h4>
+                        <ul class="list-disc list-inside text-gray-700 space-y-1">
+                            <li><strong>Разделение структуры и вида</strong> - одни и те же классы используются с разными стилями</li>
+                            <li><strong>Повторное использование</strong> - компоненты легко комбинируются</li>
+                            <li><strong>Масштабируемость</strong> - новые модификации легко добавляются</li>
+                            <li><strong>Семантика</strong> - классы отражают функцию, а не внешний вид</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Solution 3 -->
+        <section class="solution-section rounded-2xl p-8 shadow-lg">
+            <div class="flex items-center mb-6">
+                <div class="w-12 h-12 bg-amber-500 rounded-full flex items-center justify-center text-white text-xl font-bold mr-4">
+                    3
+                </div>
+                <h2 class="text-2xl font-bold text-gray-800">Решение Задания 3: Комбинирование методологий</h2>
+            </div>
+            
+            <div class="space-y-6">
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-amber-700 mb-4">Полная HTML структура страницы "Смарт-часы HealthTracker":</h3>
+                    <div class="code-block p-4 text-white text-sm mb-4">
+                        <pre>&lt;!DOCTYPE html&gt;
+&lt;html lang="ru"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;title&gt;Смарт-часы HealthTracker - Мониторинг здоровья&lt;/title&gt;
+  &lt;link rel="stylesheet" href="styles.css"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;!-- Шапка сайта с БЭМ структурой и ООCSS классами --&gt;
+  &lt;header class="header"&gt;
+    &lt;div class="header__container container"&gt;
+      &lt;div class="header__logo"&gt;
+        &lt;img src="logo.png" alt="HealthTracker" class="header__logo-img"&gt;
+      &lt;/div&gt;
+      &lt;nav class="header__nav"&gt;
+        &lt;ul class="header__nav-list"&gt;
+          &lt;li class="header__nav-item"&gt;&lt;a href="#" class="header__nav-link link"&gt;Главная&lt;/a&gt;&lt;/li&gt;
+          &lt;li class="header__nav-item"&gt;&lt;a href="#" class="header__nav-link link"&gt;Функции&lt;/a&gt;&lt;/li&gt;
+          &lt;li class="header__nav-item"&gt;&lt;a href="#" class="header__nav-link link"&gt;Цены&lt;/a&gt;&lt;/li&gt;
+          &lt;li class="header__nav-item"&gt;&lt;a href="#" class="header__nav-link link"&gt;Контакты&lt;/a&gt;&lt;/li&gt;
+        &lt;/ul&gt;
+      &lt;/nav&gt;
+      &lt;button class="header__login-btn btn btn--secondary"&gt;Войти&lt;/button&gt;
+    &lt;/div&gt;
+  &lt;/header&gt;
+
+  &lt;main&gt;
+    &lt;!-- Герой-секция --&gt;
+    &lt;section class="hero"&gt;
+      &lt;div class="hero__container container"&gt;
+        &lt;h1 class="hero__title"&gt;Смарт-часы для мониторинга здоровья&lt;/h1&gt;
+        &lt;p class="hero__subtitle"&gt;Следите за своим здоровьем в реальном времени&lt;/p&gt;
+        &lt;img src="watch-hero.png" alt="HealthTracker" class="hero__image"&gt;
+        &lt;button class="hero__order-btn btn btn--primary btn--large"&gt;Заказать сейчас&lt;/button&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;!-- Преимущества --&gt;
+    &lt;section class="features"&gt;
+      &lt;div class="features__container container"&gt;
+        &lt;h2 class="features__title"&gt;Наши преимущества&lt;/h2&gt;
+        &lt;div class="features__grid"&gt;
+          &lt;div class="feature"&gt;
+            &lt;div class="feature__icon"&gt;❤️&lt;/div&gt;
+            &lt;h3 class="feature__title"&gt;Мониторинг сердца&lt;/h3&gt;
+            &lt;p class="feature__description"&gt;Отслеживание пульса в реальном времени&lt;/p&gt;
+          &lt;/div&gt;
+          &lt;div class="feature"&gt;
+            &lt;div class="feature__icon"&gt;💤&lt;/div&gt;
+            &lt;h3 class="feature__title"&gt;Анализ сна&lt;/h3&gt;
+            &lt;p class="feature__description"&gt;Детальный анализ фаз сна&lt;/p&gt;
+          &lt;/div&gt;
+          &lt;div class="feature"&gt;
+            &lt;div class="feature__icon"&gt;🏃&lt;/div&gt;
+            &lt;h3 class="feature__title"&gt;Тренировки&lt;/h3&gt;
+            &lt;p class="feature__description"&gt;Более 50 видов тренировок&lt;/p&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;!-- Характеристики --&gt;
+    &lt;section class="specifications"&gt;
+      &lt;div class="specifications__container container"&gt;
+        &lt;h2 class="specifications__title"&gt;Технические характеристики&lt;/h2&gt;
+        &lt;table class="specifications__table table"&gt;
+          &lt;thead&gt;
+            &lt;tr&gt;
+              &lt;th&gt;Параметр&lt;/th&gt;
+              &lt;th&gt;Значение&lt;/th&gt;
+            &lt;/tr&gt;
+          &lt;/thead&gt;
+          &lt;tbody&gt;
+            &lt;tr&gt;
+              &lt;td&gt;Экран&lt;/td&gt;
+              &lt;td&gt;AMOLED, 1.4 дюйма&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+              &lt;td&gt;Аккумулятор&lt;/td&gt;
+              &lt;td&gt;7-10 дней&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+              &lt;td&gt;Водонепроницаемость&lt;/td&gt;
+              &lt;td&gt;5ATM&lt;/td&gt;
+            &lt;/tr&gt;
+          &lt;/tbody&gt;
+        &lt;/table&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;!-- Отзывы --&gt;
+    &lt;section class="testimonials"&gt;
+      &lt;div class="testimonials__container container"&gt;
+        &lt;h2 class="testimonials__title"&gt;Отзывы клиентов&lt;/h2&gt;
+        &lt;div class="testimonials__grid"&gt;
+          &lt;div class="testimonial"&gt;
+            &lt;div class="testimonial__header"&gt;
+              &lt;img src="avatar1.jpg" alt="Алексей" class="testimonial__avatar"&gt;
+              &lt;div&gt;
+                &lt;h4 class="testimonial__name"&gt;Алексей Петров&lt;/h4&gt;
+                &lt;span class="testimonial__position"&gt;Активный пользователь&lt;/span&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+            &lt;p class="testimonial__text"&gt;Эти часы помогли мне следить за здоровьем и быть в тонусе.&lt;/p&gt;
+          &lt;/div&gt;
+          &lt;div class="testimonial"&gt;
+            &lt;div class="testimonial__header"&gt;
+              &lt;img src="avatar2.jpg" alt="Мария" class="testimonial__avatar"&gt;
+              &lt;div&gt;
+                &lt;h4 class="testimonial__name"&gt;Мария Сидорова&lt;/h4&gt;
+                &lt;span class="testimonial__position"&gt;Спортсмен&lt;/span&gt;
+              &lt;/div&gt;
+            &lt;/div&gt;
+            &lt;p class="testimonial__text"&gt;Отличный мониторинг тренировок и анализа сна.&lt;/p&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;!-- Форма заказа --&gt;
+    &lt;section class="order-form"&gt;
+      &lt;div class="order-form__container container"&gt;
+        &lt;h2 class="order-form__title"&gt;Закажите сейчас&lt;/h2&gt;
+        &lt;form class="order-form__form"&gt;
+          &lt;div class="order-form__group"&gt;
+            &lt;label for="name" class="order-form__label"&gt;Имя:&lt;/label&gt;
+            &lt;input type="text" id="name" name="name" class="order-form__input input" required&gt;
+          &lt;/div&gt;
+          &lt;div class="order-form__group"&gt;
+            &lt;label for="email" class="order-form__label"&gt;Email:&lt;/label&gt;
+            &lt;input type="email" id="email" name="email" class="order-form__input input" required&gt;
+          &lt;/div&gt;
+          &lt;div class="order-form__group"&gt;
+            &lt;label for="phone" class="order-form__label"&gt;Телефон:&lt;/label&gt;
+            &lt;input type="tel" id="phone" name="phone" class="order-form__input input" required&gt;
+          &lt;/div&gt;
+          &lt;button type="submit" class="order-form__submit-btn btn btn--primary btn--large"&gt;
+            Отправить заказ
+          &lt;/button&gt;
+        &lt;/form&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+  &lt;/main&gt;
+
+  &lt;!-- Подвал --&gt;
+  &lt;footer class="footer"&gt;
+    &lt;div class="footer__container container"&gt;
+      &lt;p class="footer__copyright"&gt;&amp;copy; 2025 HealthTracker. Все права защищены.&lt;/p&gt;
+      &lt;div class="footer__social"&gt;
+        &lt;a href="#" class="footer__social-link link"&gt;Facebook&lt;/a&gt;
+        &lt;a href="#" class="footer__social-link link"&gt;Instagram&lt;/a&gt;
+        &lt;a href="#" class="footer__social-link link"&gt;Twitter&lt;/a&gt;
+      &lt;/div&gt;
+      &lt;div class="footer__contacts"&gt;
+        &lt;span class="footer__phone"&gt;+7 (XXX) XXX-XX-XX&lt;/span&gt;
+        &lt;span class="footer__email"&gt;info@healthtracker.ru&lt;/span&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+                    </div>
+                </div>
+                
+                <div class="bg-white/80 backdrop-blur-sm rounded-xl p-6 shadow-sm">
+                    <h3 class="text-xl font-semibold text-amber-700 mb-4">Пример CSS файла с комбинацией БЭМ и ООCSS:</h3>
+                    <div class="code-block p-4 text-white text-sm mb-4">
+                        <pre>/* ООCSS: Общие классы */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  border-radius: 0.25rem;
+  font-size: 1rem;
+  text-align: center;
+  transition: background-color 0.3s;
+}
+
+.btn--primary { background: #007bff; color: white; }
+.btn--secondary { background: #6c757d; color: white; }
+.btn--large { padding: 0.75rem 1.5rem; font-size: 1.1rem; }
+.btn--small { padding: 0.25rem 0.5rem; font-size: 0.875rem; }
+
+.link {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+.input {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 0.25rem;
+  font-size: 1rem;
+  width: 100%;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  padding: 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+/* БЭМ: Специфические стили для блоков */
+.header {
+  background: #f8f9fa;
+  padding: 1rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header__logo-img {
+  height: 40px;
+}
+
+.header__nav-list {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 1rem;
+}
+
+.header__nav-link {
+  padding: 0.5rem;
+}
+
+.header__login-btn {
+  padding: 0.5rem 1rem;
+}
+
+.hero {
+  padding: 4rem 0;
+  text-align: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.hero__title {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero__subtitle {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.hero__image {
+  max-width: 100%;
+  height: auto;
+  margin: 2rem 0;
+}
+
+.hero__order-btn {
+  background: #ff6b6b;
+  color: white;
+  padding: 1rem 2rem;
+  font-size: 1.2rem;
+}
+
+.features {
+  padding: 4rem 0;
+}
+
+.features__container {
+  text-align: center;
+}
+
+.features__title {
+  font-size: 2rem;
+  margin-bottom: 3rem;
+  text-align: center;
+}
+
+.features__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.feature {
+  padding: 2rem;
+  border-radius: 0.5rem;
+  background: #f8f9fa;
+}
+
+.feature__icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.feature__title {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.feature__description {
+  color: #6c757d;
+}
+
+.specifications {
+  padding: 4rem 0;
+  background: #f8f9fa;
+}
+
+.specifications__container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.specifications__title {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.specifications__table {
+  width: 100%;
+}
+
+.testimonials {
+  padding: 4rem 0;
+}
+
+.testimonials__container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.testimonials__title {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.testimonials__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.testimonial {
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  background: #f8f9fa;
+}
+
+.testimonial__header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.testimonial__avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.testimonial__name {
+  font-weight: bold;
+  margin: 0;
+}
+
+.testimonial__position {
+  color: #6c757d;
+  font-size: 0.9rem;
+}
+
+.testimonial__text {
+  margin: 0;
+  font-style: italic;
+}
+
+.order-form {
+  padding: 4rem 0;
+  background: linear-gradient(135deg, #ffeaa7 0%, #fab1a0 100%);
+}
+
+.order-form__container {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.order-form__title {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.order-form__form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.order-form__group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.order-form__label {
+  font-weight: bold;
+  text-align: left;
+}
+
+.order-form__input {
+  padding: 0.75rem;
+  border-radius: 0.25rem;
+  border: 1px solid #ccc;
+}
+
+.order-form__submit-btn {
+  padding: 1rem;
+  font-size: 1.1rem;
+}
+
+.footer {
+  padding: 2rem 0;
+  background: #343a40;
+  color: white;
+}
+
+.footer__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.footer__copyright {
+  margin: 0;
+}
+
+.footer__social {
+  display: flex;
+  gap: 1rem;
+}
+
+.footer__social-link {
+  color: white;
+  text-decoration: none;
+}
+
+.footer__contacts {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.5rem;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .header__container {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .footer__container {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .footer__social {
+    justify-content: center;
+  }
+  
+  .footer__contacts {
+    align-items: center;
+  }
+  
+  .hero__title {
+    font-size: 2rem;
+  }
+}</pre>
+                    </div>
+                    <div class="hint-box">
+                        <h4 class="font-semibold text-blue-800">Пояснения:</h4>
+                        <ul class="list-disc list-inside text-gray-700 space-y-1">
+                            <li><strong>БЭМ структура</strong> использована для именования классов по принципу блок-элемент-модификатор</li>
+                            <li><strong>ООCSS классы</strong> используются для универсальных элементов (btn, link, input, table)</li>
+                            <li>Комбинация методологий позволяет легко изменять стили и расширять функционал</li>
+                            <li>Структура кода понятна и легко читаема</li>
+                            <li>Компоненты легко переиспользуемы в других проектах</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-8 mt-12 bg-gray-800 text-white text-center">
+        <div class="max-w-6xl mx-auto px-4">
+            <p>Решения и примеры для темы 1: Методологии верстки</p>
+            <p class="mt-2 text-gray-400">© 2025 Все права защищены</p>
+            <p class="mt-2 text-gray-400">Автор: Поливанов Евгений Дмитриевич</p>
+        </div>
+    </footer>
+</body>
+</html>
